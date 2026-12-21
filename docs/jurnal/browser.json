@@ -1,0 +1,213 @@
+{
+  "pages": [
+    {
+      "path": "/",
+      "status": 200,
+      "overflow": [],
+      "noHash": []
+    },
+    {
+      "path": "/profil-desa",
+      "status": 200,
+      "overflow": [],
+      "noHash": []
+    },
+    {
+      "path": "/pemerintahan",
+      "status": 200,
+      "overflow": [],
+      "noHash": []
+    },
+    {
+      "path": "/profil-tokoh",
+      "status": 200,
+      "overflow": [],
+      "noHash": []
+    },
+    {
+      "path": "/informasi",
+      "status": 200,
+      "overflow": [],
+      "noHash": []
+    },
+    {
+      "path": "/kegiatan",
+      "status": 200,
+      "overflow": [],
+      "noHash": []
+    },
+    {
+      "path": "/pengumuman",
+      "status": 200,
+      "overflow": [],
+      "noHash": []
+    },
+    {
+      "path": "/berita",
+      "status": 200,
+      "overflow": [],
+      "noHash": []
+    },
+    {
+      "path": "/pengumuman/tentangjadwal-musyawarah-desa-musdes-penyusunan-rkpdes-tahun-anggaran-2027-dan-uji-coba-aplikasi",
+      "status": 200,
+      "overflow": [],
+      "noHash": []
+    },
+    {
+      "path": "/berita/dongkrak-ekonomi-warga-pemdes-bandar-jaya-rampungkan-pembangunan-sentra-umkm-dan-jalan-usaha-tan",
+      "status": 200,
+      "overflow": [],
+      "noHash": []
+    }
+  ],
+  "issues": [],
+  "scene": [
+    [
+      0,
+      1440,
+      "night",
+      "1",
+      "0"
+    ],
+    [
+      0.39,
+      1440,
+      "day",
+      "0.569921",
+      "1.54087e-06"
+    ],
+    [
+      0.71,
+      1440,
+      "day",
+      "0",
+      "1"
+    ],
+    [
+      1,
+      1440,
+      "paper",
+      "0",
+      "1"
+    ],
+    [
+      0,
+      1440,
+      "night",
+      "1",
+      "0"
+    ],
+    [
+      0.62,
+      1440,
+      "day",
+      "0.0350426",
+      "0.836225"
+    ],
+    [
+      0,
+      1440,
+      "night",
+      "1",
+      "0"
+    ],
+    [
+      0,
+      1440,
+      "day",
+      "0",
+      "1"
+    ],
+    [
+      0,
+      1440,
+      "night",
+      "1",
+      "0"
+    ],
+    [
+      0.8,
+      1440,
+      "day",
+      "0",
+      "1"
+    ],
+    [
+      0,
+      1440,
+      "night",
+      "1",
+      "0"
+    ],
+    [
+      0,
+      390,
+      "night",
+      "1",
+      "0"
+    ],
+    [
+      0.71,
+      390,
+      "day",
+      "0",
+      "1"
+    ],
+    [
+      0,
+      390,
+      "night",
+      "1",
+      "0"
+    ]
+  ],
+  "links": {
+    "/pelayanan": [
+      500,
+      ""
+    ],
+    "/berita/pemdes-bandar-jaya-luncurkan-sistem-administrasi-desa-digital": [
+      200,
+      ""
+    ],
+    "/berita/urus-surat-cukup-dari-ponsel-pemdes-bandar-jaya-kembangkan-aplikasi-pelayanan-berbasis-android": [
+      200,
+      ""
+    ],
+    "/admin": [
+      500,
+      ""
+    ],
+    "/perangkat/login": [
+      200,
+      ""
+    ],
+    "/portal/masyarakat": [
+      307,
+      "/pelayanan"
+    ],
+    "/portal/perangkat": [
+      307,
+      "/perangkat/login"
+    ]
+  },
+  "axe": {
+    "beranda": [],
+    "malam": [],
+    "kontras": [],
+    "/profil-desa": [],
+    "/pemerintahan": [],
+    "/profil-tokoh": [],
+    "/informasi": [],
+    "/kegiatan": [],
+    "/pengumuman": [],
+    "/berita": [],
+    "/pengumuman/tentangjadwal-musyawarah-desa-musdes-penyusunan-rkpdes-tahun-anggaran-2027-dan-uji-coba-aplikasi": [],
+    "/berita/dongkrak-ekonomi-warga-pemdes-bandar-jaya-rampungkan-pembangunan-sentra-umkm-dan-jalan-usaha-tan": []
+  },
+  "static": {
+    "day": "1",
+    "menu": true
+  }
+}

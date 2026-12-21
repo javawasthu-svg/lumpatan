@@ -1,0 +1,143 @@
+{
+  "spill": 0,
+  "files": {
+    "bukit-dekat.svg": {
+      "width": 1600,
+      "height": 700,
+      "bytes": 559,
+      "hasAlpha": true
+    },
+    "bukit-jauh.svg": {
+      "width": 1600,
+      "height": 700,
+      "bytes": 664,
+      "hasAlpha": true
+    },
+    "fasad.webp": {
+      "width": 1535,
+      "height": 1181,
+      "bytes": 263540,
+      "hasAlpha": true,
+      "transparent": 425097,
+      "visible": 1387738
+    },
+    "flag-foreground.webp": {
+      "width": 1535,
+      "height": 1181,
+      "bytes": 18904,
+      "hasAlpha": true,
+      "transparent": 1786714,
+      "visible": 26121
+    },
+    "garden-foreground.webp": {
+      "width": 1535,
+      "height": 1181,
+      "bytes": 93006,
+      "hasAlpha": true,
+      "transparent": 1606975,
+      "visible": 205860
+    },
+    "ground-environment.webp": {
+      "width": 1535,
+      "height": 1181,
+      "bytes": 98048,
+      "hasAlpha": true,
+      "transparent": 1481399,
+      "visible": 331436
+    },
+    "kantor-1535.webp": {
+      "width": 1535,
+      "height": 1181,
+      "bytes": 279410,
+      "hasAlpha": true,
+      "transparent": 400094,
+      "visible": 1412741
+    },
+    "kantor-768.webp": {
+      "width": 768,
+      "height": 591,
+      "bytes": 86830,
+      "hasAlpha": true,
+      "transparent": 98088,
+      "visible": 355800
+    },
+    "kantor-building-cutout.webp": {
+      "width": 1535,
+      "height": 1181,
+      "bytes": 91806,
+      "hasAlpha": true,
+      "transparent": 960800,
+      "visible": 852035
+    },
+    "kantor-dawn-reference.webp": {
+      "width": 1535,
+      "height": 1181,
+      "bytes": 254620,
+      "hasAlpha": false
+    },
+    "kantor-day-reference.webp": {
+      "width": 1535,
+      "height": 1181,
+      "bytes": 309660,
+      "hasAlpha": false
+    },
+    "kantor-night-reference.webp": {
+      "width": 1535,
+      "height": 1181,
+      "bytes": 184510,
+      "hasAlpha": false
+    },
+    "kantor-original-day.webp": {
+      "width": 1535,
+      "height": 1181,
+      "bytes": 435324,
+      "hasAlpha": false
+    },
+    "paper-texture.webp": {
+      "width": 448,
+      "height": 448,
+      "bytes": 3740,
+      "hasAlpha": false
+    },
+    "sky-dawn.webp": {
+      "width": 1535,
+      "height": 1181,
+      "bytes": 24266,
+      "hasAlpha": false
+    },
+    "sky-day.webp": {
+      "width": 1535,
+      "height": 1181,
+      "bytes": 32856,
+      "hasAlpha": false
+    },
+    "sky-night.webp": {
+      "width": 1535,
+      "height": 1181,
+      "bytes": 16802,
+      "hasAlpha": false
+    },
+    "torn-paper-edge.svg": {
+      "width": 1600,
+      "height": 80,
+      "bytes": 3175,
+      "hasAlpha": true
+    },
+    "window-light-mask.png": {
+      "width": 1535,
+      "height": 1181,
+      "bytes": 3253,
+      "hasAlpha": true,
+      "transparent": 1782558,
+      "visible": 30277
+    },
+    "window-light-overlay.webp": {
+      "width": 1535,
+      "height": 1181,
+      "bytes": 11468,
+      "hasAlpha": true,
+      "transparent": 1782558,
+      "visible": 30277
+    }
+  }
+}

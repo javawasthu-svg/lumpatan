@@ -1,0 +1,232 @@
+.village-os .contact-banner {
+  background: var(--paper);
+  color: var(--v-ink);
+  border-top: var(--line);
+
+  & .contact-banner__layout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: clamp(20px, 4vw, 60px);
+    padding-block: clamp(30px, 3.25vw, 52px);
+  }
+
+  & .contact-banner__copy {
+    border-inline-start: 2px solid var(--gold);
+    padding-inline-start: clamp(14px, 2vw, 24px);
+  }
+
+  & .contact-banner__copy h2 {
+    margin: 0 0 8px;
+    color: var(--v-ink);
+    font: 600 clamp(1.65rem, 2.4vw, 2.35rem)/1.13 var(--display);
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
+
+  & p {
+    margin: 0;
+    max-width: 56ch;
+    color: var(--v-muted);
+    font: 500 0.95rem/1.55 var(--v-font);
+  }
+
+  & .contact-banner__actions {
+    display: flex;
+    gap: 10px;
+    flex-shrink: 0;
+  }
+
+  & .contact-banner__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 46px;
+    padding: 10px 15px;
+    border: 1px solid var(--forest);
+    border-radius: 5px;
+    background: var(--forest);
+    color: var(--stock);
+    font: 700 0.875rem/1.4 var(--v-font);
+    text-decoration: none;
+  }
+
+  & .contact-banner__button--outline {
+    color: var(--v-ink);
+    border-color: var(--v-border);
+    background: transparent;
+  }
+
+  & .contact-banner__button:hover {
+    border-color: var(--gold);
+    background: var(--gold);
+    color: var(--ink);
+  }
+}
+
+.village-os .site-footer.institution-footer {
+  padding-block: clamp(30px, 4vw, 58px) 16px;
+  border-top: 1px solid color-mix(in srgb, var(--gold) 65%, var(--forest));
+
+  & > .journal-branch {
+    width: min(216px, 40vw);
+    opacity: 0.17;
+  }
+
+  & .institution-footer__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr) minmax(0, 0.85fr);
+    align-items: start;
+    gap: clamp(24px, 4vw, 60px);
+    padding-bottom: clamp(22px, 3vw, 40px);
+  }
+
+  & .footer-brand {
+    grid-column: auto;
+    min-width: 0;
+  }
+
+  & .footer-brand .r-badge {
+    width: 41px;
+    height: auto;
+  }
+
+  & .footer-brand .brand-lockup__name {
+    font-size: 1.5rem;
+  }
+
+  & .footer-location {
+    margin-top: 14px;
+    max-width: 32ch;
+  }
+
+  & .institution-footer__hours {
+    margin: 8px 0 0;
+  }
+
+  & .footer-column {
+    min-width: 0;
+  }
+
+  & .footer-column h2 {
+    font: 600 1.34rem/1.15 var(--display);
+    margin: 0 0 9px;
+  }
+
+  & .footer-column h2 .print-icon {
+    width: 19px;
+    height: 19px;
+  }
+
+  & .institution-footer__links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    list-style: none;
+    gap: 0 14px;
+    margin: 0;
+    padding: 0;
+  }
+
+  & :is(.footer-column a, .footer-location, .institution-footer__hours) {
+    font-size: 0.875rem;
+    line-height: 1.45;
+  }
+
+  & .footer-column a {
+    min-height: 36px;
+    padding: 6px 0;
+    width: fit-content;
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-underline-offset: 0.24em;
+  }
+
+  & .footer-column a:hover {
+    color: var(--gold);
+    text-decoration-color: currentColor;
+  }
+
+  & .footer-column--portal a {
+    min-height: 40px;
+    border-bottom-color: color-mix(in srgb, var(--gold) 36%, transparent);
+  }
+
+  & .footer-bottom {
+    padding-top: 15px;
+    border-top: 1px solid color-mix(in srgb, var(--gold) 36%, transparent);
+  }
+
+  & .footer-bottom p {
+    display: block;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .village-os .site-footer.institution-footer .institution-footer__grid {
+    grid-template-columns: 1.35fr 1fr;
+  }
+
+  .village-os .site-footer.institution-footer .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 680px) {
+  .village-os .contact-banner {
+    & .contact-banner__layout {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 18px;
+    }
+
+    & .contact-banner__actions {
+      flex-wrap: wrap;
+    }
+  }
+
+  .village-os .site-footer.institution-footer {
+    & .institution-footer__grid {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 22px;
+    }
+
+    & .footer-column a {
+      min-height: 42px;
+    }
+
+    & .footer-column--portal {
+      padding-top: 16px;
+      border-top: 1px solid color-mix(in srgb, var(--gold) 26%, transparent);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  .village-os[data-lite="false"] {
+    & .contact-banner__button,
+    & .institution-footer .footer-column a {
+      transition:
+        color 160ms ease,
+        background-color 160ms ease,
+        border-color 160ms ease,
+        text-decoration-color 160ms ease;
+    }
+
+    &
+      :is(.contact-banner__button, .institution-footer .footer-column--portal a)
+      svg {
+      transition: transform 160ms ease;
+    }
+
+    &
+      :is(
+        .contact-banner__button,
+        .institution-footer .footer-column--portal a
+      ):hover
+      svg {
+      transform: translateX(2px);
+    }
+  }
+}

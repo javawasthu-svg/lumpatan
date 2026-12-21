@@ -1,0 +1,268 @@
+{
+  "musi.webp": {
+    "source": "C:/Users/LENOVO/.codex/generated_images/01a2942b-635b-79a1-b88a-ae11c73b0d82/exec-3633defa-2772-46c8-8fb3-8c216b47f8a2.png",
+    "width": 1650,
+    "height": 929,
+    "bytes": 151588,
+    "alpha": false,
+    "role": "Panorama Musi, rumah panggung dan hutan seberang. Mask air dan refleksi memakai koordinat sama.",
+    "generator": "ImageGen bawaan",
+    "original": [
+      1672,
+      941
+    ]
+  },
+  "musi-sm.webp": {
+    "source": "C:/Users/LENOVO/.codex/generated_images/01a2942b-635b-79a1-b88a-ae11c73b0d82/exec-3633defa-2772-46c8-8fb3-8c216b47f8a2.png",
+    "width": 900,
+    "height": 507,
+    "bytes": 47766,
+    "alpha": false,
+    "role": "Panorama Musi, rumah panggung dan hutan seberang. Mask air dan refleksi memakai koordinat sama.",
+    "generator": "ImageGen bawaan",
+    "original": [
+      1672,
+      941
+    ]
+  },
+  "sawit.webp": {
+    "source": "C:/Users/LENOVO/.codex/generated_images/01a2942b-635b-79a1-b88a-ae11c73b0d82/exec-c6843afb-f643-4a6c-9b38-eb685a4dc4b1.png",
+    "width": 1650,
+    "height": 929,
+    "bytes": 344152,
+    "alpha": false,
+    "role": "Jajaran sawit tengah, jauh dan cahaya jalan kebun.",
+    "generator": "ImageGen bawaan",
+    "original": [
+      1672,
+      941
+    ]
+  },
+  "sawit-sm.webp": {
+    "source": "C:/Users/LENOVO/.codex/generated_images/01a2942b-635b-79a1-b88a-ae11c73b0d82/exec-c6843afb-f643-4a6c-9b38-eb685a4dc4b1.png",
+    "width": 900,
+    "height": 507,
+    "bytes": 101960,
+    "alpha": false,
+    "role": "Jajaran sawit tengah, jauh dan cahaya jalan kebun.",
+    "generator": "ImageGen bawaan",
+    "original": [
+      1672,
+      941
+    ]
+  },
+  "bumi.webp": {
+    "source": "C:/Users/LENOVO/.codex/generated_images/01a2942b-635b-79a1-b88a-ae11c73b0d82/exec-90e98494-0339-4c9c-8087-0217808420dd.png",
+    "width": 1650,
+    "height": 929,
+    "bytes": 467746,
+    "alpha": false,
+    "role": "Akar berjalin, humus, lempung dan pasir.",
+    "generator": "ImageGen bawaan",
+    "original": [
+      1672,
+      941
+    ]
+  },
+  "bumi-sm.webp": {
+    "source": "C:/Users/LENOVO/.codex/generated_images/01a2942b-635b-79a1-b88a-ae11c73b0d82/exec-90e98494-0339-4c9c-8087-0217808420dd.png",
+    "width": 900,
+    "height": 507,
+    "bytes": 136168,
+    "alpha": false,
+    "role": "Akar berjalin, humus, lempung dan pasir.",
+    "generator": "ImageGen bawaan",
+    "original": [
+      1672,
+      941
+    ]
+  },
+  "batu.webp": {
+    "source": "C:/Users/LENOVO/.codex/generated_images/01a2942b-635b-79a1-b88a-ae11c73b0d82/exec-80cb4883-be57-49dc-bccc-b864224b6a94.png",
+    "width": 1650,
+    "height": 929,
+    "bytes": 271856,
+    "alpha": false,
+    "role": "Sedimen, rekahan dan urat mineral.",
+    "generator": "ImageGen bawaan",
+    "original": [
+      1672,
+      941
+    ]
+  },
+  "batu-sm.webp": {
+    "source": "C:/Users/LENOVO/.codex/generated_images/01a2942b-635b-79a1-b88a-ae11c73b0d82/exec-80cb4883-be57-49dc-bccc-b864224b6a94.png",
+    "width": 900,
+    "height": 507,
+    "bytes": 74630,
+    "alpha": false,
+    "role": "Sedimen, rekahan dan urat mineral.",
+    "generator": "ImageGen bawaan",
+    "original": [
+      1672,
+      941
+    ]
+  },
+  "minyak.webp": {
+    "source": "C:/Users/LENOVO/.codex/generated_images/01a2942b-635b-79a1-b88a-ae11c73b0d82/exec-b108cdc0-2ba9-4f12-94f9-763af930cea9.png",
+    "width": 1650,
+    "height": 929,
+    "bytes": 236076,
+    "alpha": false,
+    "role": "Pori dan tetes minyak makro.",
+    "generator": "ImageGen bawaan",
+    "original": [
+      1672,
+      941
+    ]
+  },
+  "minyak-sm.webp": {
+    "source": "C:/Users/LENOVO/.codex/generated_images/01a2942b-635b-79a1-b88a-ae11c73b0d82/exec-b108cdc0-2ba9-4f12-94f9-763af930cea9.png",
+    "width": 900,
+    "height": 507,
+    "bytes": 75476,
+    "alpha": false,
+    "role": "Pori dan tetes minyak makro.",
+    "generator": "ImageGen bawaan",
+    "original": [
+      1672,
+      941
+    ]
+  },
+  "ufuk.webp": {
+    "source": "C:/Users/LENOVO/.codex/generated_images/01a2942b-635b-79a1-b88a-ae11c73b0d82/exec-28c014a4-f40e-45d9-8e5d-a328b4a6035d.png",
+    "width": 1650,
+    "height": 929,
+    "bytes": 259076,
+    "alpha": false,
+    "role": "Panorama udara untuk CTA dan footer.",
+    "generator": "ImageGen bawaan",
+    "original": [
+      1672,
+      941
+    ]
+  },
+  "ufuk-sm.webp": {
+    "source": "C:/Users/LENOVO/.codex/generated_images/01a2942b-635b-79a1-b88a-ae11c73b0d82/exec-28c014a4-f40e-45d9-8e5d-a328b4a6035d.png",
+    "width": 900,
+    "height": 507,
+    "bytes": 74294,
+    "alpha": false,
+    "role": "Panorama udara untuk CTA dan footer.",
+    "generator": "ImageGen bawaan",
+    "original": [
+      1672,
+      941
+    ]
+  },
+  "tepi.webp": {
+    "source": "C:/Users/LENOVO/.codex/generated_images/01a2942b-635b-79a1-b88a-ae11c73b0d82/exec-28b76022-6658-461e-a8ee-38fbebc41feb.png",
+    "width": 1650,
+    "height": 929,
+    "bytes": 243898,
+    "alpha": true,
+    "clear": 863765,
+    "solid": 358,
+    "role": "Semak, vegetasi dekat dan rumput permukaan tanah.",
+    "generator": "ImageGen bawaan",
+    "original": [
+      1672,
+      941
+    ],
+    "visible": 669085,
+    "peakAlpha": 255
+  },
+  "tepi-sm.webp": {
+    "source": "C:/Users/LENOVO/.codex/generated_images/01a2942b-635b-79a1-b88a-ae11c73b0d82/exec-28b76022-6658-461e-a8ee-38fbebc41feb.png",
+    "width": 900,
+    "height": 507,
+    "bytes": 77774,
+    "alpha": true,
+    "clear": 257435,
+    "solid": 233,
+    "role": "Semak, vegetasi dekat dan rumput permukaan tanah.",
+    "generator": "ImageGen bawaan",
+    "original": [
+      1672,
+      941
+    ],
+    "visible": 198865,
+    "peakAlpha": 255
+  },
+  "tajuk.webp": {
+    "source": "C:/Users/LENOVO/.codex/generated_images/01a2942b-635b-79a1-b88a-ae11c73b0d82/exec-deaacbe5-d8c7-41ea-9209-ebd3875402b6.png",
+    "width": 1650,
+    "height": 929,
+    "bytes": 540974,
+    "alpha": true,
+    "clear": 442943,
+    "solid": 4,
+    "role": "Siluet sawit, batang, daun dekat dan tajuk jauh.",
+    "generator": "ImageGen bawaan",
+    "original": [
+      1672,
+      941
+    ],
+    "visible": 1089907,
+    "peakAlpha": 255
+  },
+  "tajuk-sm.webp": {
+    "source": "C:/Users/LENOVO/.codex/generated_images/01a2942b-635b-79a1-b88a-ae11c73b0d82/exec-deaacbe5-d8c7-41ea-9209-ebd3875402b6.png",
+    "width": 900,
+    "height": 507,
+    "bytes": 156970,
+    "alpha": true,
+    "clear": 132145,
+    "solid": 0,
+    "role": "Siluet sawit, batang, daun dekat dan tajuk jauh.",
+    "generator": "ImageGen bawaan",
+    "original": [
+      1672,
+      941
+    ],
+    "visible": 324155,
+    "peakAlpha": 253
+  },
+  "perahu.svg": {
+    "width": 260,
+    "height": 80,
+    "alpha": true,
+    "source": "SVG lokal",
+    "role": "Perahu dan pantulan",
+    "bytes": 971
+  },
+  "layers": [
+    [
+      "kabut",
+      "CSS .mist"
+    ],
+    [
+      "refleksi air",
+      "CSS .water dengan mask dari musi"
+    ],
+    [
+      "tajuk dekat dan jauh",
+      "CSS .crowns / .far / .fronds dari tajuk"
+    ],
+    [
+      "garis tanah",
+      "CSS .grass dari tepi"
+    ],
+    [
+      "kilau mineral",
+      "CSS data-plane=batu ::after"
+    ],
+    [
+      "pipa vertikal",
+      "CSS .bore / .casing / .collars"
+    ],
+    [
+      "aliran minyak",
+      "CSS .crude i, --phase / --flow / --depth di gerak.ts"
+    ],
+    [
+      "cahaya kembali",
+      "CSS data-plane=ufuk radial-gradient"
+    ]
+  ]
+}

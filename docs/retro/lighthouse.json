@@ -1,0 +1,318 @@
+{
+  "before": {
+    "tool": "13.9.1",
+    "mode": "mobile",
+    "date": "2026-12-20T08:34:07.242Z",
+    "scores": {
+      "performance": 0.61,
+      "accessibility": 1,
+      "best-practices": 0.96,
+      "seo": 1,
+      "agentic-browsing": 0.74
+    },
+    "metrics": {
+      "firstContentfulPaint": 908,
+      "largestContentfulPaint": 8693,
+      "interactive": 8723,
+      "speedIndex": 2567,
+      "totalBlockingTime": 88,
+      "maxPotentialFID": 106,
+      "cumulativeLayoutShift": 0.261228295259763,
+      "cumulativeLayoutShiftMainFrame": 0.261228295259763,
+      "timeToFirstByte": 674,
+      "observedTimeOrigin": 0,
+      "observedTimeOriginTs": 75482471791,
+      "observedNavigationStart": 0,
+      "observedNavigationStartTs": 75482471791,
+      "observedFirstPaint": 1152,
+      "observedFirstPaintTs": 75483623632,
+      "observedFirstContentfulPaint": 1152,
+      "observedFirstContentfulPaintTs": 75483623632,
+      "observedFirstContentfulPaintAllFrames": 1152,
+      "observedFirstContentfulPaintAllFramesTs": 75483623632,
+      "observedLargestContentfulPaint": 1667,
+      "observedLargestContentfulPaintTs": 75484138955,
+      "observedLargestContentfulPaintAllFrames": 1667,
+      "observedLargestContentfulPaintAllFramesTs": 75484138955,
+      "observedTraceEnd": 3108,
+      "observedTraceEndTs": 75485580143,
+      "observedLoad": 896,
+      "observedLoadTs": 75483367472,
+      "observedDomContentLoaded": 848,
+      "observedDomContentLoadedTs": 75483319659,
+      "observedCumulativeLayoutShift": 0.261228295259763,
+      "observedCumulativeLayoutShiftMainFrame": 0.261228295259763,
+      "observedFirstVisualChange": 304,
+      "observedFirstVisualChangeTs": 75482775791,
+      "observedLastVisualChange": 1954,
+      "observedLastVisualChangeTs": 75484425791,
+      "observedSpeedIndex": 1574,
+      "observedSpeedIndexTs": 75484046108
+    },
+    "bytes": 1783526,
+    "images": [
+      [
+        "d381a299d682b79e074b6726ac8b37298d65ea03-1672x941.png?w=960&auto=format",
+        77275
+      ],
+      [
+        "2dcd06abc2d5949d940b1204075a1231fbf4b273-472x709.png?w=180&auto=format",
+        6703
+      ],
+      [
+        "2882e1cc6363b92adf5437e30072e10ede4b2ff3-2916x5184.jpg?w=180&auto=format",
+        7529
+      ],
+      [
+        "61853a80b9113fd5d625c6253164d21eeb673f67-2007x2939.jpg?w=180&auto=format",
+        7557
+      ],
+      [
+        "d31185f44409534dfc68655c2c613707cd15326d-1276x1242.png?w=760&auto=format",
+        31681
+      ],
+      [
+        "d381a299d682b79e074b6726ac8b37298d65ea03-1672x941.png?w=1600&auto=format",
+        205995
+      ],
+      [
+        "f3c73d068699ae244aa289290269e58b876c2985-1080x1350.png?w=1080&auto=format",
+        239395
+      ]
+    ]
+  },
+  "intermediate": {
+    "tool": "13.9.1",
+    "mode": "mobile",
+    "date": "2026-12-20T08:52:19.338Z",
+    "scores": {
+      "performance": 0.74,
+      "accessibility": 1,
+      "best-practices": 0.96,
+      "seo": 1,
+      "agentic-browsing": 1
+    },
+    "metrics": {
+      "firstContentfulPaint": 910,
+      "largestContentfulPaint": 9454,
+      "interactive": 9530,
+      "speedIndex": 3011,
+      "totalBlockingTime": 120,
+      "maxPotentialFID": 223,
+      "cumulativeLayoutShift": 0,
+      "cumulativeLayoutShiftMainFrame": 0,
+      "timeToFirstByte": 455,
+      "observedTimeOrigin": 0,
+      "observedTimeOriginTs": 76574574052,
+      "observedNavigationStart": 0,
+      "observedNavigationStartTs": 76574574052,
+      "observedFirstPaint": 892,
+      "observedFirstPaintTs": 76575465978,
+      "observedFirstContentfulPaint": 1142,
+      "observedFirstContentfulPaintTs": 76575715926,
+      "observedFirstContentfulPaintAllFrames": 1142,
+      "observedFirstContentfulPaintAllFramesTs": 76575715926,
+      "observedLargestContentfulPaint": 1898,
+      "observedLargestContentfulPaintTs": 76576471950,
+      "observedLargestContentfulPaintAllFrames": 1898,
+      "observedLargestContentfulPaintAllFramesTs": 76576471950,
+      "observedTraceEnd": 2415,
+      "observedTraceEndTs": 76576988663,
+      "observedLoad": 1017,
+      "observedLoadTs": 76575590669,
+      "observedDomContentLoaded": 896,
+      "observedDomContentLoadedTs": 76575469627,
+      "observedCumulativeLayoutShift": 0,
+      "observedCumulativeLayoutShiftMainFrame": 0,
+      "observedFirstVisualChange": 323,
+      "observedFirstVisualChangeTs": 76574897052,
+      "observedLastVisualChange": 1524,
+      "observedLastVisualChangeTs": 76576098052,
+      "observedSpeedIndex": 1244,
+      "observedSpeedIndexTs": 76575817858
+    },
+    "bytes": 1503436,
+    "images": [
+      [
+        "lencana-muba.webp",
+        40080
+      ],
+      [
+        "d381a299d682b79e074b6726ac8b37298d65ea03-1672x941.png?w=800&auto=format",
+        57675
+      ],
+      [
+        "2dcd06abc2d5949d940b1204075a1231fbf4b273-472x709.png?w=180&auto=format",
+        6706
+      ],
+      [
+        "2882e1cc6363b92adf5437e30072e10ede4b2ff3-2916x5184.jpg?w=180&auto=format",
+        7529
+      ],
+      [
+        "61853a80b9113fd5d625c6253164d21eeb673f67-2007x2939.jpg?w=180&auto=format",
+        7557
+      ],
+      [
+        "f3c73d068699ae244aa289290269e58b876c2985-1080x1350.png?w=1080&auto=format",
+        238878
+      ]
+    ]
+  },
+  "experiment": {
+    "tool": "13.9.1",
+    "mode": "mobile",
+    "date": "2026-12-20T08:53:47.675Z",
+    "scores": {
+      "performance": 0.3,
+      "accessibility": 1,
+      "best-practices": 0.96,
+      "seo": 1,
+      "agentic-browsing": 0.63
+    },
+    "metrics": {
+      "firstContentfulPaint": 911,
+      "largestContentfulPaint": 9594,
+      "interactive": 9672,
+      "speedIndex": 3892,
+      "totalBlockingTime": 1318,
+      "maxPotentialFID": 1036,
+      "cumulativeLayoutShift": 0.390712619851839,
+      "cumulativeLayoutShiftMainFrame": 0.390712619851839,
+      "timeToFirstByte": 554,
+      "observedTimeOrigin": 0,
+      "observedTimeOriginTs": 76663108516,
+      "observedNavigationStart": 0,
+      "observedNavigationStartTs": 76663108516,
+      "observedFirstPaint": 995,
+      "observedFirstPaintTs": 76664103879,
+      "observedFirstContentfulPaint": 1440,
+      "observedFirstContentfulPaintTs": 76664548334,
+      "observedFirstContentfulPaintAllFrames": 1440,
+      "observedFirstContentfulPaintAllFramesTs": 76664548334,
+      "observedLargestContentfulPaint": 2652,
+      "observedLargestContentfulPaintTs": 76665760651,
+      "observedLargestContentfulPaintAllFrames": 2652,
+      "observedLargestContentfulPaintAllFramesTs": 76665760651,
+      "observedTraceEnd": 3168,
+      "observedTraceEndTs": 76666276244,
+      "observedLoad": 1973,
+      "observedLoadTs": 76665081985,
+      "observedDomContentLoaded": 1107,
+      "observedDomContentLoadedTs": 76664215989,
+      "observedCumulativeLayoutShift": 0.390712619851839,
+      "observedCumulativeLayoutShiftMainFrame": 0.390712619851839,
+      "observedFirstVisualChange": 191,
+      "observedFirstVisualChangeTs": 76663299516,
+      "observedLastVisualChange": 2040,
+      "observedLastVisualChangeTs": 76665148516,
+      "observedSpeedIndex": 1669,
+      "observedSpeedIndexTs": 76664777958
+    },
+    "bytes": 1489127,
+    "images": [
+      [
+        "lencana-muba.webp",
+        40080
+      ],
+      [
+        "d381a299d682b79e074b6726ac8b37298d65ea03-1672x941.png?w=800&auto=format",
+        57332
+      ],
+      [
+        "2dcd06abc2d5949d940b1204075a1231fbf4b273-472x709.png?w=180&auto=format",
+        6697
+      ],
+      [
+        "2882e1cc6363b92adf5437e30072e10ede4b2ff3-2916x5184.jpg?w=180&auto=format",
+        7863
+      ],
+      [
+        "61853a80b9113fd5d625c6253164d21eeb673f67-2007x2939.jpg?w=180&auto=format",
+        7557
+      ],
+      [
+        "f3c73d068699ae244aa289290269e58b876c2985-1080x1350.png?w=800&auto=format",
+        224111
+      ]
+    ]
+  },
+  "after": {
+    "tool": "13.9.1",
+    "mode": "mobile",
+    "date": "2026-12-20T08:54:26.106Z",
+    "scores": {
+      "performance": 0.73,
+      "accessibility": 1,
+      "best-practices": 0.96,
+      "seo": 1,
+      "agentic-browsing": 1
+    },
+    "metrics": {
+      "firstContentfulPaint": 911,
+      "largestContentfulPaint": 9454,
+      "interactive": 9531,
+      "speedIndex": 3269,
+      "totalBlockingTime": 135,
+      "maxPotentialFID": 231,
+      "cumulativeLayoutShift": 0,
+      "cumulativeLayoutShiftMainFrame": 0,
+      "timeToFirstByte": 455,
+      "observedTimeOrigin": 0,
+      "observedTimeOriginTs": 76701340927,
+      "observedNavigationStart": 0,
+      "observedNavigationStartTs": 76701340927,
+      "observedFirstPaint": 853,
+      "observedFirstPaintTs": 76702193818,
+      "observedFirstContentfulPaint": 1096,
+      "observedFirstContentfulPaintTs": 76702436878,
+      "observedFirstContentfulPaintAllFrames": 1096,
+      "observedFirstContentfulPaintAllFramesTs": 76702436878,
+      "observedLargestContentfulPaint": 1877,
+      "observedLargestContentfulPaintTs": 76703217726,
+      "observedLargestContentfulPaintAllFrames": 1877,
+      "observedLargestContentfulPaintAllFramesTs": 76703217726,
+      "observedTraceEnd": 2366,
+      "observedTraceEndTs": 76703706584,
+      "observedLoad": 975,
+      "observedLoadTs": 76702315527,
+      "observedDomContentLoaded": 902,
+      "observedDomContentLoadedTs": 76702242477,
+      "observedCumulativeLayoutShift": 0,
+      "observedCumulativeLayoutShiftMainFrame": 0,
+      "observedFirstVisualChange": 310,
+      "observedFirstVisualChangeTs": 76701650927,
+      "observedLastVisualChange": 1501,
+      "observedLastVisualChangeTs": 76702841927,
+      "observedSpeedIndex": 1245,
+      "observedSpeedIndexTs": 76702585477
+    },
+    "bytes": 1503671,
+    "images": [
+      [
+        "lencana-muba.webp",
+        40080
+      ],
+      [
+        "d381a299d682b79e074b6726ac8b37298d65ea03-1672x941.png?w=800&auto=format",
+        57676
+      ],
+      [
+        "2dcd06abc2d5949d940b1204075a1231fbf4b273-472x709.png?w=180&auto=format",
+        6697
+      ],
+      [
+        "2882e1cc6363b92adf5437e30072e10ede4b2ff3-2916x5184.jpg?w=180&auto=format",
+        7529
+      ],
+      [
+        "61853a80b9113fd5d625c6253164d21eeb673f67-2007x2939.jpg?w=180&auto=format",
+        7585
+      ],
+      [
+        "f3c73d068699ae244aa289290269e58b876c2985-1080x1350.png?w=1080&auto=format",
+        238859
+      ]
+    ]
+  }
+}

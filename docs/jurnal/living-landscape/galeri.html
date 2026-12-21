@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="id">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lumpatan · The Living Landscape</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #071917;
+      color: #fff7e4;
+      font: 16px/1.5 system-ui;
+    }
+    main {
+      width: min(1340px, 93vw);
+      margin: auto;
+      padding: 4vh 0;
+    }
+    h1 {
+      margin: 0;
+      font: clamp(42px, 7vw, 100px)/1 Georgia;
+      letter-spacing: -0.055em;
+    }
+    small,
+    label,
+    a,
+    output {
+      color: #ffd397;
+    }
+    small {
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+    nav,
+    footer,
+    section {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin: 18px 0;
+    }
+    a {
+      text-underline-offset: 4px;
+    }
+    button,
+    select {
+      background: #13332b;
+      color: inherit;
+      font: inherit;
+      border: 1px solid #cbba8377;
+      border-radius: 6px;
+      padding: 9px 13px;
+      cursor: pointer;
+    }
+    input {
+      accent-color: #f8bf63;
+      flex: 1;
+      min-width: 155px;
+    }
+    figure {
+      margin: 0;
+      background: #03100e;
+    }
+    figure a {
+      display: grid;
+      place-items: center;
+    }
+    img {
+      display: block;
+      max-width: 100%;
+      max-height: 65vh;
+    }
+    figcaption {
+      padding: 12px;
+      color: #dbdbbe;
+      text-align: center;
+    }
+    button:hover {
+      background: #345345;
+    }
+    footer {
+      border-top: 1px solid #ffe8ba40;
+      padding-top: 20px;
+      font-size: 14px;
+    }
+  </style>
+  <main>
+    <small>Desa Lumpatan · Musi Banyuasin</small>
+    <h1>The Living Landscape</h1>
+    <nav>
+      <a href="perjalanan.mp4">Putar perjalanan dua arah</a><a href="konsep.jpg">Konsep lingkungan</a
+      ><a href="detail1366.jpg">Transisi laptop</a><a href="detail390.jpg">Transisi ponsel</a
+      ><a href="statis390.jpg">Gerak rendah</a><a href="nojs.jpg">Tanpa JavaScript</a>
+    </nav>
+    <section>
+      <select aria-label="Ukuran layar">
+        <option value="desktop">Desktop 1920 × 1080</option>
+        <option value="laptop">Laptop 1366 × 768</option>
+        <option value="tablet">Tablet 820 × 1180</option>
+        <option value="ponsel">Ponsel 390 × 844</option>
+      </select>
+      <button id="prev" aria-label="Sebelumnya">←</button>
+      <input type="range" min="0" max="100" step="5" value="0" aria-label="Posisi gulir" />
+      <output>0%</output>
+      <button id="next" aria-label="Berikutnya">→</button>
+      <a id="grid" href="desktop.jpg">Lihat semua bingkai</a>
+    </section>
+    <figure>
+      <a href="scroll/desktop-000.jpg"><img src="scroll/desktop-000.jpg" alt="Pembukaan" /></a>
+      <figcaption></figcaption>
+    </figure>
+    <footer>
+      84 tangkapan Chromium lokal setelah pengumuman ditutup. Klik gambar untuk ukuran asli. Nama Bandar Jaya
+      pada materi CMS masih berasal dari sumber terhubung. Panorama dan geologi merupakan ilustrasi artistik.
+    </footer>
+  </main>
+  <script>
+    const el = (s) => document.querySelector(s),
+      mode = el("select"),
+      pos = el("input");
+    function paint() {
+      const file = "scroll/" + mode.value + "-" + pos.value.padStart(3, "0") + ".jpg";
+      el("output").value = pos.value + "%";
+      el("figure a").href = el("img").src = file;
+      el("#grid").href = mode.value + ".jpg";
+      el("figcaption").textContent = el("img").alt =
+        mode.selectedOptions[0].textContent +
+        " · " +
+        pos.value +
+        "% dari jarak gulir · " +
+        (pos.value / 5 + 1) +
+        " / 21";
+    }
+    function step(n) {
+      pos.value = +pos.value + n;
+      paint();
+    }
+    el("#prev").onclick = () => step(-5);
+    el("#next").onclick = () => step(5);
+    mode.onchange = pos.oninput = paint;
+    document.onkeydown = (e) => {
+      if (e.target.matches("select,input")) return;
+      if (e.key === "ArrowRight") step(5);
+      if (e.key === "ArrowLeft") step(-5);
+    };
+    paint();
+  </script>
+</html>

@@ -1,0 +1,988 @@
+/* The global 110px padding would add a second gap above public anchors. */
+html:has(.village-os) {
+  scroll-padding-top: 0;
+}
+@media (max-width: 1050px) {
+  .village-os[data-village-theme] {
+    --mast: 74px;
+  }
+}
+@media (max-width: 767px) {
+  .village-os[data-village-theme] {
+    --mast: 68px;
+  }
+}
+.village-os {
+  --mast: 84px;
+  --title: 600 clamp(2rem, 3.55vw, 3.25rem)/1.09 var(--display);
+  --sub: 600 clamp(1.28rem, 1.7vw, 1.65rem)/1.2 var(--display);
+  --line: 1px solid color-mix(in srgb, var(--v-ink) 19%, transparent);
+  --v-space: clamp(48px, 6.2vw, 94px);
+  background: var(--paper);
+  & .paper-tear,
+  & .journal-seal {
+    display: none;
+  }
+  & .r-bar,
+  & .r-bar[data-sky],
+  &:has(.village-home > .dawn:first-child) .r-bar:not([data-sky]) {
+    background: var(--forest);
+    color: var(--stock);
+    border: 0;
+    box-shadow: inset 0 -1px #c5a2644d;
+  }
+  & .r-bar .r-nav > :is(a, button):hover,
+  & .r-bar .brand-lockup:hover .brand-lockup__name {
+    color: var(--gold);
+  }
+  & .r-bar .r-square {
+    color: inherit;
+    background: none;
+  }
+  & .r-bar .r-dropdown {
+    border-radius: 4px;
+    background: var(--v-surface);
+    border-top: 3px solid var(--gold);
+  }
+  & :is(.r-btn, .button.button--outline, .footer-column a.footer-inline-link) {
+    border-radius: 5px;
+    font: 700 0.9rem/1.4 var(--v-font);
+    min-height: 46px;
+  }
+  & .r-bar .r-btn.green {
+    background: var(--gold);
+    color: var(--ink);
+    border: 0;
+  }
+  & .r-bar .r-btn.green:hover {
+    background: var(--stock);
+  }
+  & .site-footer {
+    overflow: clip;
+    isolation: isolate;
+    border-top: 1px solid var(--gold);
+  }
+  & .site-footer > .journal-branch {
+    position: absolute;
+    z-index: -1;
+    right: 0;
+    bottom: 0;
+    scale: -1 1;
+    width: min(28rem, 52%);
+    color: var(--gold);
+    opacity: 0.16;
+    pointer-events: none;
+  }
+  & .site-footer .footer-column h2 {
+    font: var(--sub);
+    color: var(--gold);
+  }
+  & .site-footer .footer-column--portal a {
+    border: 0;
+    border-bottom: 1px solid #ffffff38;
+    border-radius: 0;
+    padding: 10px 0;
+  }
+  & .site-footer .footer-inline-link {
+    color: var(--ink);
+  }
+  & .journal-intro {
+    scroll-margin-top: var(--mast);
+  }
+  & .quick-band {
+    background: var(--forest);
+    color: var(--stock);
+  }
+  & .quick-band .r-shortcuts {
+    gap: 0;
+    padding: 20px 0;
+    grid-template-columns: repeat(auto-fit, minmax(21%, 1fr));
+  }
+  & .quick-band .r-shortcuts > a {
+    color: inherit;
+    gap: 14px;
+    border: 0;
+    padding: 10px clamp(8px, 1.55vw, 26px);
+    min-width: 0;
+    --spot: var(--gold);
+    &:not(:first-child) {
+      border-left: 1px solid #ffffff38;
+    }
+    &:first-child {
+      padding-left: 0;
+    }
+    & span .print-icon {
+      width: 34px;
+      height: 34px;
+      color: var(--gold);
+    }
+    & strong {
+      font: 700 clamp(0.875rem, 1.2vw, 1.1rem)/1.4 var(--v-font);
+    }
+    & small {
+      font: 500 0.8rem/1.5 var(--v-font);
+      color: #ffffffc9;
+    }
+    & > svg {
+      position: static;
+      color: var(--gold);
+      margin-left: auto;
+    }
+    &:hover strong {
+      color: var(--gold);
+    }
+  }
+  & .poster {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.35fr);
+    gap: 8%;
+    padding-block: var(--v-space);
+  }
+  & .poster-scene {
+    order: -1;
+    margin: auto;
+    width: min(100%, 390px);
+  }
+  & .postcard {
+    background: none;
+    border: 0;
+    padding: 0;
+    transform: none;
+    box-shadow: none;
+    color: var(--v-ink);
+  }
+  & .postcard:before {
+    display: none;
+  }
+  & .postcard .postcard-print {
+    aspect-ratio: 1/1.13;
+    background: var(--v-tint);
+    border-radius: 48% 48% 0 0;
+    outline: 1px solid var(--gold);
+    outline-offset: 7px;
+  }
+  & .postcard figcaption {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 24px 0 0;
+    font: 600 0.8rem/1.4 var(--v-font);
+    color: var(--v-muted);
+  }
+  & .postcard figcaption strong {
+    font: var(--sub);
+    color: var(--v-ink);
+    border-right: 1px solid var(--gold);
+    padding-right: 12px;
+  }
+  & .poster .r-label {
+    font-size: 0.76rem;
+    letter-spacing: 0.14em;
+  }
+  & .poster .r-label:before {
+    content: "";
+    width: 44px;
+    height: 2px;
+    background: var(--gold);
+  }
+  & .poster .poster-desc {
+    color: var(--v-muted);
+    line-height: 1.75;
+  }
+  & .village-home {
+    & h2:not(.sr-only),
+    & .poster-copy h2 {
+      font: var(--title);
+      letter-spacing: -0.04em;
+      margin: 0 0 18px;
+      text-wrap: balance;
+    }
+    & .poster-copy h2 {
+      margin-top: 18px;
+    }
+    &
+      :is(
+        .section-heading,
+        .homepage-government-heading,
+        .homepage-figures-heading,
+        .statistics-intro,
+        .profile-copy,
+        .homepage-welcome-section
+      )
+      p {
+      line-height: 1.75;
+    }
+    &
+      > :is(
+        .section,
+        .statistics-section,
+        .homepage-welcome-section,
+        .closing-section,
+        .homepage-cms-metrics
+      ) {
+      border: 0;
+      padding-block: var(--v-space);
+    }
+    & .profile-section,
+    & .homepage-government-section,
+    & .documents-section {
+      background: color-mix(in srgb, var(--sage) 17%, var(--paper));
+    }
+    & .profile-grid {
+      display: grid;
+      align-items: center;
+      grid-template-columns: 1fr 1.08fr;
+      gap: 7%;
+    }
+    & .profile-visual {
+      transform: none;
+      background: none;
+      box-shadow: none;
+      border: 0;
+      padding: 0;
+      order: 1;
+      min-height: 0;
+    }
+    & .profile-visual .r-print {
+      background: none;
+      transform: none;
+      border-radius: 0;
+      box-shadow: none;
+      padding: 0;
+      border: 0;
+      position: relative;
+      overflow: visible;
+      aspect-ratio: 1.06;
+      min-height: 0;
+    }
+    & .r-print img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 68% center;
+      position: absolute;
+      inset: 0;
+      border-radius: 2px 74px 2px 2px;
+    }
+    & .r-print .journal-branch {
+      position: absolute;
+      width: 30%;
+      inset: auto auto 0 -12%;
+      color: var(--gold);
+      opacity: 1;
+    }
+    & .profile-visual .r-place {
+      position: static;
+      background: none;
+      padding: 15px 0 0;
+      transform: none;
+      box-shadow: none;
+      color: var(--v-muted);
+      font: 600 0.87rem/1.55 var(--v-font);
+    }
+    & .profile-checklist li {
+      padding-block: 9px;
+      border-bottom: var(--line);
+    }
+    & .statistics-section {
+      background: var(--paper);
+      padding-bottom: 0;
+    }
+    & .statistics-intro h2 {
+      max-width: none;
+    }
+    & .statistics-card:first-child {
+      --v-ink: inherit;
+      --v-muted: inherit;
+      color: var(--v-ink);
+    }
+    & .statistics-wrap {
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+    & .statistics-grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0;
+      border-block: var(--line);
+      padding-block: 22px;
+    }
+    &
+      :is(
+        .statistics-card,
+        .service-card,
+        .homepage-figure-card,
+        .gallery-card,
+        .document-card,
+        .village-updates__list,
+        .village-updates__lead,
+        .homepage-government-chart,
+        .homepage-cms-metrics__grid > *
+      ) {
+      background: none;
+      border: 0;
+      box-shadow: none;
+      transform: none;
+      border-radius: 0;
+      min-height: 0;
+      padding: 0;
+    }
+    & .statistics-card {
+      padding: 4px 20px;
+      text-align: left;
+      align-items: start;
+      justify-items: start;
+      gap: 6px;
+    }
+    & .statistics-card + .statistics-card {
+      border-left: var(--line);
+    }
+    & .statistics-card strong {
+      font: 700 clamp(1.8rem, 3.2vw, 3.4rem)/1.2 var(--v-font);
+      letter-spacing: -0.04em;
+      color: var(--v-accent);
+    }
+    & .statistics-card__icon {
+      display: none;
+    }
+    & [data-empty="true"] {
+      --plot-height: 94px;
+      box-shadow: none;
+    }
+    & .homepage-cms-metrics__grid > * {
+      border-left: 2px solid var(--gold);
+      padding-left: 24px;
+    }
+    & .services-grid {
+      gap: clamp(20px, 3vw, 48px);
+    }
+    & .service-card {
+      border-top: var(--line);
+      padding-top: 26px;
+      gap: 16px;
+    }
+    & .service-card__top {
+      flex-direction: row-reverse;
+      justify-content: space-between;
+    }
+    & .service-card__number {
+      color: var(--v-muted);
+      font: 600 0.8rem var(--v-font);
+      letter-spacing: 0.1em;
+    }
+    & .service-card__link {
+      color: var(--v-accent);
+      background: none;
+      padding: 10px 0;
+      border: 0;
+      border-radius: 0;
+      border-bottom: 1px solid var(--gold);
+    }
+    &
+      :is(
+        .service-card,
+        .document-card,
+        .homepage-figure-card,
+        .gallery-card,
+        .village-updates__list
+      )
+      h3 {
+      font: var(--sub);
+      letter-spacing: -0.02em;
+    }
+    & .homepage-figure-card__media {
+      border-radius: 3px;
+      aspect-ratio: 4/5;
+    }
+    & .homepage-figure-card__media img {
+      object-position: center 20%;
+    }
+    & .homepage-government-note {
+      background: none;
+      border-top: var(--line);
+      padding: 18px 0;
+    }
+    & .information-section .section-heading {
+      border: 0;
+      padding: 0;
+    }
+    & .village-updates {
+      grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+      gap: 32px 6%;
+      align-items: start;
+    }
+    & .village-updates__lead {
+      grid-row: span 2;
+    }
+    & .news-rail {
+      display: grid;
+      gap: 34px;
+      min-width: 0;
+    }
+    & .village-updates__list {
+      border-top: 2px solid var(--gold);
+      padding-top: 22px;
+    }
+    & .village-updates__list .information-card__icon {
+      display: none;
+    }
+    & .village-updates__list li a {
+      line-height: 1.6;
+    }
+    & .news-slider__body h3 {
+      font: 600 clamp(1.5rem, 2.4vw, 2.3rem)/1.2 var(--display);
+    }
+    & .news-slider__body p {
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    & .gallery-section {
+      padding-top: 0;
+    }
+    & .gallery-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+    & .gallery-card:first-child {
+      grid-column: span 2;
+    }
+    & .gallery-card img {
+      width: 100%;
+      height: clamp(220px, 25vw, 390px);
+      object-fit: cover;
+      border-radius: 2px;
+    }
+    & .documents-grid {
+      display: block;
+    }
+    & .document-card {
+      display: grid;
+      grid-template-columns: 0.7fr 1fr 1.3fr minmax(140px, auto);
+      gap: 24px;
+      align-items: center;
+      border-top: var(--line);
+      padding-block: 24px;
+    }
+    & .document-card > * {
+      margin: 0;
+    }
+    & .document-card__top {
+      justify-content: start;
+      gap: 14px;
+    }
+    & .document-card__bottom {
+      border: 0;
+      flex-wrap: wrap;
+      padding: 0;
+      justify-content: end;
+    }
+    & .document-card__bottom small:empty {
+      display: none;
+    }
+    & .closing-section {
+      background: var(--forest);
+      padding-block: 0;
+    }
+    & .closing-panel {
+      border: 0;
+      border-radius: 0;
+      box-shadow: none;
+      padding: var(--v-space) 0;
+      background: transparent;
+      color: var(--stock);
+      min-height: 0;
+    }
+    & .closing-panel :is(h2, p, .closing-panel__contact) {
+      color: var(--stock);
+    }
+    & .closing-panel__pattern {
+      display: none;
+    }
+    & .r-campaign {
+      opacity: 0.5;
+    }
+  }
+  & .village-content main:not(.village-home) {
+    &
+      :is(
+        .newsroom-heading,
+        .public-archive__header,
+        .village-government-hero,
+        .village-information-hero,
+        .village-figures-hero,
+        .article-header,
+        .village-figure-detail__hero
+      ) {
+      border: 0;
+      border-bottom: var(--line);
+      padding: clamp(24px, 4vw, 64px) 0;
+      margin-bottom: 32px;
+    }
+    &
+      :is(
+        header,
+        .newsroom-heading,
+        .public-archive__header,
+        .village-government-hero,
+        .village-information-hero,
+        .village-figures-hero,
+        .article-header,
+        .village-figure-detail__hero
+      )
+      h1 {
+      font: 600 clamp(2.15rem, 4.4vw, 4rem)/1.1 var(--display);
+      letter-spacing: -0.04em;
+      color: var(--v-ink);
+      text-wrap: balance;
+    }
+    & .village-profile-hero {
+      border-radius: 2px;
+      background: var(--forest);
+    }
+    & .village-profile-hero h1 {
+      color: var(--stock);
+    }
+    & .eyebrow {
+      display: none;
+    }
+    &
+      :is(
+        .newsroom-card,
+        .newsroom-side-card,
+        .newsroom-sidebar,
+        .public-archive-card,
+        .village-government-unit,
+        .village-figure-card,
+        .village-information-service-card,
+        .village-profile-vision
+      ) {
+      box-shadow: none;
+      background: transparent;
+      border: 0;
+      border-radius: 0;
+      border-top: var(--line);
+      padding: 22px 0;
+    }
+    & .newsroom-sidebar {
+      padding: 22px 0;
+    }
+    & .newsroom-eyebrow {
+      display: none;
+    }
+    & .newsroom-lead {
+      border: none;
+      box-shadow: none;
+      background: none;
+    }
+    & .newsroom-lead__body {
+      padding-inline: 0;
+    }
+    &
+      :is(
+        .village-information-workflow li,
+        .village-information-feature-grid article
+      ) {
+      background: none;
+      border: none;
+      border-top: var(--line);
+      padding: 20px 0;
+    }
+    &
+      :is(.village-information-heading, .village-government-section__heading)
+      h2 {
+      font: 600 clamp(1.75rem, 2.7vw, 2.65rem)/1.16 var(--display);
+      letter-spacing: -0.035em;
+    }
+    & .village-profile-hero .village-profile-hero__content {
+      max-width: 45rem;
+    }
+    & .article-content {
+      max-width: 70ch;
+      margin-inline: auto;
+    }
+    & .article-header h1 {
+      font-size: clamp(2rem, 3.55vw, 3.35rem);
+    }
+    & .article-content :is(p, li) {
+      font: 500 clamp(1rem, 1.3vw, 1.16rem)/1.85 var(--v-font);
+    }
+    & :is(.r-crumb, .public-archive__back) {
+      font: 600 0.875rem/1.6 var(--v-font);
+    }
+    & .public-archive-card:nth-child(odd) {
+      transform: none;
+      margin-top: 0;
+    }
+  }
+  & .bj-org-chart-node {
+    border: var(--line);
+    box-shadow: none;
+    border-radius: 2px;
+    border-top: 2px solid var(--gold);
+  }
+}
+@media (max-width: 1000px) {
+  .village-os .quick-band .r-shortcuts > a > svg {
+    display: none;
+  }
+  .village-os .quick-band .r-shortcuts > a small {
+    display: none;
+  }
+  .village-os .village-home .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .village-os .village-home .document-card {
+    grid-template-columns: 1fr auto;
+    gap: 12px;
+  }
+  .village-os .village-home .document-card__bottom {
+    grid-row: 1/4;
+    grid-column: 2;
+    max-width: 150px;
+  }
+}
+@media (max-width: 800px) {
+  .village-os {
+    & .quick-band .r-shortcuts {
+      grid-template-columns: 1fr 1fr;
+      gap: 12px 0;
+      padding: 16px 0;
+    }
+    & .quick-band .r-shortcuts > a {
+      display: flex;
+      padding: 9px;
+      gap: 8px;
+    }
+    & .quick-band .r-shortcuts > a span .print-icon {
+      margin: 0;
+    }
+    & .quick-band .r-shortcuts > a:nth-child(odd) {
+      border: 0;
+      padding-left: 0;
+    }
+    & .quick-band .r-shortcuts > a span .print-icon {
+      width: 25px;
+      height: 25px;
+    }
+    & .quick-band .r-shortcuts > a strong {
+      font-size: 0.81rem;
+    }
+    & .poster,
+    & .village-home :is(.profile-grid, .village-updates) {
+      grid-template-columns: 1fr;
+      gap: 36px;
+    }
+    & .poster-scene {
+      width: min(74%, 315px);
+      display: block;
+    }
+    & .poster .poster-actions {
+      gap: 10px;
+    }
+    & .poster .poster-actions .r-btn {
+      flex: 1 1 auto;
+    }
+    & .village-home .profile-visual {
+      order: -1;
+    }
+    & .village-home .profile-visual .r-print {
+      aspect-ratio: 1.5;
+    }
+    & .village-home .statistics-grid {
+      grid-template-columns: 1fr 1fr;
+      gap: 22px 0;
+    }
+    & .village-home .statistics-card {
+      padding: 4px 12px;
+    }
+    & .village-home .statistics-card:nth-child(odd) {
+      border: 0;
+      padding-left: 0;
+    }
+    & .village-home .gallery-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+    & .village-home .village-updates__lead {
+      grid-row: auto;
+    }
+  }
+}
+@media (max-width: 580px) {
+  .village-os .village-home {
+    & :is(.services-grid, .gallery-grid, .document-card) {
+      grid-template-columns: 1fr;
+    }
+    & .gallery-card:first-child {
+      grid-column: auto;
+    }
+    & .document-card__bottom {
+      grid-area: auto;
+      max-width: none;
+      justify-content: start;
+    }
+    & .service-card {
+      gap: 12px;
+    }
+    & .service-card__top {
+      justify-content: space-between;
+      gap: 20px;
+    }
+  }
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  .village-os[data-lite="false"] .village-home {
+    & .profile-visual img {
+      transition: filter 0.35s;
+    }
+    & .profile-visual:hover img {
+      filter: brightness(1.08);
+    }
+    & .service-card__link:hover {
+      text-decoration: underline;
+      text-underline-offset: 5px;
+    }
+  }
+}
+
+.village-os {
+  & .portrait-grid,
+  & .potential-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--v-gap);
+    margin-block: 34px;
+  }
+  & .portrait-grid article {
+    text-align: center;
+  }
+  & .portrait-grid article img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    object-position: center 18%;
+    margin-inline: auto;
+  }
+  & :is(.portrait-grid, .potential-grid) h3 {
+    font: var(--sub);
+    letter-spacing: -0.025em;
+    margin: 20px 0 4px;
+  }
+  & .portrait-grid small {
+    color: var(--v-muted);
+    font-size: 0.78rem;
+  }
+  & .homepage-government-chart summary {
+    cursor: pointer;
+    color: var(--v-accent);
+    font-weight: 700;
+    padding: 14px 0;
+    border-top: var(--line);
+  }
+  & .potential-grid img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1.45;
+    object-fit: cover;
+  }
+  & .river-view {
+    background:
+      linear-gradient(90deg, #102b26f8, #102b26ba 52%, #102b2622),
+      url(/jurnal/bentang/musi.webp) center 53% / cover;
+  }
+  &
+    .village-content
+    main
+    :is(.village-information-section, .village-government-section) {
+    background: none;
+    box-shadow: none;
+    padding: 24px 0;
+    border: none;
+  }
+  &
+    .village-content
+    main
+    :is(.village-profile-members, .village-government-unit__grid)
+    article {
+    border: 0;
+    border-top: var(--line);
+    padding: 20px 0;
+    background: none;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+  }
+  &
+    .village-content
+    main
+    :is(.village-profile-members__photo, .village-government-person__photo) {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    border-radius: 2px;
+    overflow: hidden;
+  }
+  &
+    .village-content
+    main
+    :is(.village-profile-members__photo, .village-government-person__photo)
+    img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 18%;
+  }
+  & .village-content main .public-archive__empty {
+    border: 0;
+    border-left: 2px solid var(--gold);
+    border-radius: 0;
+    box-shadow: none;
+    background: none;
+    padding: 18px 24px;
+    min-height: 0;
+    text-align: left;
+    justify-items: start;
+    align-items: start;
+  }
+  & .village-home .gallery-section:has(.public-archive__empty) .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+  &
+    .village-home
+    .gallery-section:has(.public-archive__empty)
+    .section-heading {
+    margin: 0;
+  }
+  &
+    .village-home
+    .gallery-section:has(.public-archive__empty)
+    .public-archive__empty
+    h3 {
+    font: var(--sub);
+    margin-bottom: 8px;
+  }
+  &
+    .village-home
+    .gallery-section:has(.public-archive__empty)
+    .public-archive__empty
+    > span {
+    display: none;
+  }
+  & .village-home .gallery-section {
+    padding-top: var(--v-space);
+    border-top: var(--line);
+  }
+  & .village-home .closing-panel .r-campaign {
+    display: none;
+  }
+  & .village-home .closing-panel__content {
+    max-width: none;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 12px 8%;
+    align-items: center;
+  }
+  & .village-home .closing-panel__actions {
+    grid-area: 1/2/3/3;
+    margin: 0;
+  }
+  & .village-home .closing-panel__content h2 {
+    margin: 0;
+  }
+}
+@media (max-width: 900px) {
+  .village-os .village-home .closing-panel__content {
+    display: block;
+  }
+  .village-os .village-home .closing-panel__actions {
+    margin-top: 24px;
+  }
+  .village-os .village-home .closing-panel__content h2 {
+    margin-bottom: 15px;
+  }
+}
+@media (max-width: 650px) {
+  .village-os {
+    & .portrait-grid,
+    & .potential-grid,
+    & .village-home .gallery-section:has(.public-archive__empty) .container {
+      grid-template-columns: 1fr;
+      gap: 26px;
+    }
+    & .portrait-grid article {
+      display: grid;
+      text-align: left;
+      grid-template-columns: 34% 1fr;
+      gap: 4px 18px;
+      align-content: center;
+    }
+    & .portrait-grid article img,
+    & .portrait-grid article > svg {
+      grid-area: 1/1/4/2;
+      align-self: center;
+    }
+    & .portrait-grid article h3 {
+      margin: 0;
+      align-self: end;
+      font-size: 1.14rem;
+    }
+    & .portrait-grid article p {
+      font-size: 0.89rem;
+    }
+    & .portrait-grid article small {
+      font-size: 0.68rem;
+    }
+  }
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) and (min-width: 901px) {
+    .village-os[data-lite="false"] .village-home .potential-grid article {
+      animation: local-drift linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 80%;
+    }
+  }
+}
+@keyframes local-drift {
+  from {
+    translate: 0 14px;
+  }
+  to {
+    translate: 0 -10px;
+  }
+}
+.village-os .village-home .related-news {
+  display: grid;
+  gap: 16px;
+  padding-bottom: 10px;
+  & a {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 15px;
+    color: var(--v-ink);
+    font: 600 1rem/1.45 var(--v-font);
+    border-top: var(--line);
+    padding-top: 16px;
+  }
+  & img {
+    width: clamp(84px, 9vw, 135px);
+    height: auto;
+    aspect-ratio: 1.35;
+    object-fit: cover;
+  }
+  & a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  & small {
+    display: block;
+    color: var(--v-muted);
+    font-size: 0.78rem;
+    margin-top: 6px;
+  }
+}

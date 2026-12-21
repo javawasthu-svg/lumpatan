@@ -1,0 +1,188 @@
+{
+  "geo": [
+    [
+      "dawn",
+      0,
+      2095
+    ],
+    [
+      "journal-intro",
+      2095.1875,
+      792
+    ],
+    [
+      "section profile-section",
+      2887.375,
+      755
+    ],
+    [
+      "statistics-section",
+      3642.34375,
+      763
+    ],
+    [
+      "section services-section",
+      4405.25,
+      775
+    ],
+    [
+      "section homepage-government-section",
+      5180.46875,
+      1021
+    ],
+    [
+      "section information-section",
+      6201.890625,
+      1217
+    ],
+    [
+      "section gallery-section",
+      7418.90625,
+      295
+    ],
+    [
+      "section documents-section",
+      7713.984375,
+      649
+    ],
+    [
+      "closing-section",
+      8363.21875,
+      400
+    ],
+    [
+      "site-footer",
+      8762.953125,
+      679
+    ]
+  ],
+  "logs": [],
+  "frames": [
+    {
+      "y": 0,
+      "overflow": 0,
+      "active": [],
+      "assets": []
+    },
+    {
+      "y": 418,
+      "overflow": 0,
+      "active": [],
+      "assets": []
+    },
+    {
+      "y": 836,
+      "overflow": 0,
+      "active": [],
+      "assets": []
+    },
+    {
+      "y": 1254,
+      "overflow": 0,
+      "active": [],
+      "assets": []
+    },
+    {
+      "y": 1672,
+      "overflow": 0,
+      "active": [],
+      "assets": []
+    },
+    {
+      "y": 2091,
+      "overflow": 0,
+      "active": [],
+      "assets": []
+    },
+    {
+      "y": 2509,
+      "overflow": 0,
+      "active": [],
+      "assets": []
+    },
+    {
+      "y": 2927,
+      "overflow": 0,
+      "active": [],
+      "assets": []
+    },
+    {
+      "y": 3345,
+      "overflow": 0,
+      "active": [],
+      "assets": []
+    },
+    {
+      "y": 3763,
+      "overflow": 0,
+      "active": [],
+      "assets": []
+    },
+    {
+      "y": 4181,
+      "overflow": 0,
+      "active": [],
+      "assets": []
+    },
+    {
+      "y": 4599,
+      "overflow": 0,
+      "active": [],
+      "assets": []
+    },
+    {
+      "y": 5017,
+      "overflow": 0,
+      "active": [],
+      "assets": []
+    },
+    {
+      "y": 5435,
+      "overflow": 0,
+      "active": [],
+      "assets": []
+    },
+    {
+      "y": 5853,
+      "overflow": 0,
+      "active": [],
+      "assets": []
+    },
+    {
+      "y": 6272,
+      "overflow": 0,
+      "active": [],
+      "assets": []
+    },
+    {
+      "y": 6690,
+      "overflow": 0,
+      "active": [],
+      "assets": []
+    },
+    {
+      "y": 7108,
+      "overflow": 0,
+      "active": [],
+      "assets": []
+    },
+    {
+      "y": 7526,
+      "overflow": 0,
+      "active": [],
+      "assets": []
+    },
+    {
+      "y": 7944,
+      "overflow": 0,
+      "active": [],
+      "assets": []
+    },
+    {
+      "y": 8362,
+      "overflow": 0,
+      "active": [],
+      "assets": []
+    }
+  ]
+}

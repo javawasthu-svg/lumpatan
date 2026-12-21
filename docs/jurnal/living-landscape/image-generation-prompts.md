@@ -1,0 +1,33 @@
+# ImageGen bawaan · pelat lingkungan
+
+## musi
+
+Photorealistic cinematic landscape matte painting for a South Sumatran lowland village, Sekayu. Fine atmospheric depth, natural humid haze, honey light from upper right, deep teal forest shadows. Elegant fine grain, natural documentary colour. Landscape widescreen 16:9 full bleed. No writing, borders, graphic design, captions, logos or office building. Eye level from the water on the wide Musi river. Distant flat bank of lush tropical rainforest with coconut palms and several small authentic Sumatran wooden stilt houses with rust metal roofs on the right. Thin layer of luminous drifting fog. Muted blue sky with peach and cream morning clouds in top third, treeline then shoreline at 46 percent. Lower half entirely calm bronze olive blue water with fine ripples, liquid gold reflection to right. Open unobstructed view, no foreground leaves, no boats, no mountains.
+
+## sawit
+
+Photorealistic cinematic landscape matte painting for a South Sumatran lowland village, Sekayu. Fine atmospheric depth, natural humid haze, honey light from upper right, deep teal forest shadows. Elegant fine grain, natural documentary colour. Landscape widescreen 16:9 full bleed. No writing, borders, graphic design, captions, logos or office building. Inside a mature Indonesian oil palm plantation at sunrise with huge feathery gracefully arching palm fronds above, sculptural rough trunks arranged in receding rows, lush carpet of grass and small ferns beneath. Volumetric shafts of pale gold sunlight streaming from upper right onto a narrow curving dirt path at right. Left half in cool dark shadow. Immersive ground-level wide angle. No people.
+
+## bumi
+
+Photorealistic cinematic landscape matte painting for a South Sumatran lowland village, Sekayu. Fine atmospheric depth, natural humid haze, honey light from upper right, deep teal forest shadows. Elegant fine grain, natural documentary colour. Landscape widescreen 16:9 full bleed. No writing, borders, graphic design, captions, logos or office building. An extraordinary realistic side-on vertical soil cross section, completely filling the frame edge to edge with richly textured underground earth, no sky no ground above, like a museum natural history diorama. A dense network of intricate golden threadlike oil palm roots emerging from the top edge of frame, especially upper right, descending and branching into dark rich umber loam, pebbles, layers of sienna clay and coarse ochre sand at bottom. Raking amber sidelighting. No cut edges or diagrams.
+
+## batu
+
+Photorealistic cinematic landscape matte painting for a South Sumatran lowland village, Sekayu. Fine atmospheric depth, natural humid haze, honey light from upper right, deep teal forest shadows. Elegant fine grain, natural documentary colour. Landscape widescreen 16:9 full bleed. No writing, borders, graphic design, captions, logos or office building. A closeup vertical wall entirely made up of underground geological strata. Warm sandstone, charcoal shale, alternating wavy undulating and steeply slanting sedimentary bands, dimensional cracked rock faces, sharp thin metallic amber mineral veins gleaming in crevices concentrated on right. Sculptural relief, dramatic chiaroscuro almost black left side. Fill the frame entirely with these underground layers. No sky, no scenery above ground, no lava.
+
+## minyak
+
+Photorealistic cinematic landscape matte painting for a South Sumatran lowland village, Sekayu. Fine atmospheric depth, natural humid haze, honey light from upper right, deep teal forest shadows. Elegant fine grain, natural documentary colour. Landscape widescreen 16:9 full bleed. No writing, borders, graphic design, captions, logos or office building. Extreme macro of a fractured dark brown porous rock formation underground. Black glistening viscous petroleum beads trapped in tiny pores and fissures inside very dark sandstone, liquid amber reflections on wet edges especially on right. Strong material tactile surface detail and dimensionality like a backlit scientific museum exhibit. Fill the whole image with richly textured rock in deep darkness. No lava, no pool of liquid, no pipe.
+
+## ufuk
+
+Photorealistic cinematic landscape matte painting for a South Sumatran lowland village, Sekayu. Fine atmospheric depth, natural humid haze, honey light from upper right, deep teal forest shadows. Elegant fine grain, natural documentary colour. Landscape widescreen 16:9 full bleed. No writing, borders, graphic design, captions, logos or office building. A breathtaking aerial drone panorama of a village amid lush green tropical coconut trees, orange tiled roofs and small wooden houses clustered on the banks of a wide sinuous S bend of the Musi river extending from lower right towards the luminous golden sun on the right horizon, mist over the flat jungle of South Sumatra. Luminous pastel blue sky, golden clouds, sunrise. Dark richly detailed village roofs and treetops below, sense of scale, no mountains, no large buildings.
+
+## tepi
+
+Photorealistic cinematic landscape matte painting for a South Sumatran lowland village, Sekayu. Fine atmospheric depth, natural humid haze, honey light from upper right, deep teal forest shadows. Elegant fine grain, natural documentary colour. Landscape widescreen 16:9 full bleed. No writing, borders, graphic design, captions, logos or office building. Transparent alpha cutout foreground asset. A single continuous low undulating bank of layered dense Indonesian tropical riverside vegetation, tall grasses, delicate fern leaves, broad banana leaves, wild bushes. Spans FULL WIDTH along bottom edge with dense dark opaque lower portion to bottom and realistic delicate leafy skyline, dipping down in middle with taller shrubs at side edges. Backlit golden foliage tips, deep forest greens. All space above leaves transparent, no ground, no sky, no water.
+
+## tajuk
+
+Photorealistic cinematic landscape matte painting for a South Sumatran lowland village, Sekayu. Fine atmospheric depth, natural humid haze, honey light from upper right, deep teal forest shadows. Elegant fine grain, natural documentary colour. Landscape widescreen 16:9 full bleed. No writing, borders, graphic design, captions, logos or office building. Transparent alpha isolated cutout asset. A group of photoreal mature Indonesian oil palm trees forming a single undulating skyline, large delicate arching feathered fronds, towering tall nearest palm on right, smaller lower palm trees at left. Realistically rough trunks reach the bottom edge. Bottom filled with understory of green oil palm fronds. Dark green with backlit golden tips, no sky or landscape. All space between fronds and above crowns is transparent.

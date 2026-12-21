@@ -1,0 +1,44 @@
+[
+  {
+    "documents": 3,
+    "nodes": 4469,
+    "jsEventListeners": 803,
+    "heap": 13607228,
+    "scene": 0
+  },
+  {
+    "documents": 3,
+    "nodes": 4469,
+    "jsEventListeners": 801,
+    "heap": 13663248,
+    "scene": 0
+  },
+  {
+    "documents": 3,
+    "nodes": 4469,
+    "jsEventListeners": 801,
+    "heap": 13742568,
+    "scene": 0
+  },
+  {
+    "documents": 3,
+    "nodes": 4469,
+    "jsEventListeners": 801,
+    "heap": 13788040,
+    "scene": 0
+  },
+  {
+    "documents": 3,
+    "nodes": 4469,
+    "jsEventListeners": 801,
+    "heap": 13780184,
+    "scene": 0
+  },
+  {
+    "documents": 3,
+    "nodes": 4469,
+    "jsEventListeners": 801,
+    "heap": 13797868,
+    "scene": 0
+  }
+]

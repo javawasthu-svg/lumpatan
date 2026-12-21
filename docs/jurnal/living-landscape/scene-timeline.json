@@ -1,0 +1,282 @@
+{
+  "desktop": {
+    "range": 23631,
+    "anchors": [
+      {
+        "land": "dawn",
+        "y": 0,
+        "height": 4536,
+        "percent": 0
+      },
+      {
+        "land": "dataran",
+        "y": 4536,
+        "height": 1342,
+        "percent": 19.2
+      },
+      {
+        "land": "musi",
+        "y": 5877.578125,
+        "height": 2999,
+        "percent": 24.87
+      },
+      {
+        "land": "sawit",
+        "y": 8876.984375,
+        "height": 3844,
+        "percent": 37.56
+      },
+      {
+        "land": "bumi",
+        "y": 12721.046875,
+        "height": 3030,
+        "percent": 53.83
+      },
+      {
+        "land": "batu",
+        "y": 15750.640625,
+        "height": 3337,
+        "percent": 66.65
+      },
+      {
+        "land": "minyak",
+        "y": 19087.390625,
+        "height": 3458,
+        "percent": 80.77
+      },
+      {
+        "land": "ufuk",
+        "y": 22545.125,
+        "height": 1362,
+        "percent": 95.4
+      },
+      {
+        "land": "site-footer",
+        "y": 23906.765625,
+        "height": 803,
+        "percent": 100
+      }
+    ],
+    "files": [
+      "tepi.webp",
+      "musi.webp",
+      "perahu.svg",
+      "tajuk.webp",
+      "sawit.webp",
+      "bumi.webp",
+      "batu.webp",
+      "minyak.webp",
+      "ufuk.webp"
+    ]
+  },
+  "laptop": {
+    "range": 18077,
+    "anchors": [
+      {
+        "land": "dawn",
+        "y": 0,
+        "height": 3226,
+        "percent": 0
+      },
+      {
+        "land": "dataran",
+        "y": 3225.59375,
+        "height": 972,
+        "percent": 17.84
+      },
+      {
+        "land": "musi",
+        "y": 4197.46875,
+        "height": 2255,
+        "percent": 23.22
+      },
+      {
+        "land": "sawit",
+        "y": 6452.828125,
+        "height": 3099,
+        "percent": 35.7
+      },
+      {
+        "land": "bumi",
+        "y": 9551.78125,
+        "height": 2303,
+        "percent": 52.84
+      },
+      {
+        "land": "batu",
+        "y": 11854.734375,
+        "height": 2630,
+        "percent": 65.58
+      },
+      {
+        "land": "minyak",
+        "y": 14485.015625,
+        "height": 2720,
+        "percent": 80.13
+      },
+      {
+        "land": "ufuk",
+        "y": 17205.4375,
+        "height": 894,
+        "percent": 95.18
+      },
+      {
+        "land": "site-footer",
+        "y": 18099.734375,
+        "height": 744,
+        "percent": 100
+      }
+    ],
+    "files": [
+      "tepi.webp",
+      "musi.webp",
+      "perahu.svg",
+      "tajuk.webp",
+      "sawit.webp",
+      "bumi.webp",
+      "batu.webp",
+      "minyak.webp",
+      "ufuk.webp"
+    ]
+  },
+  "tablet": {
+    "range": 25365,
+    "anchors": [
+      {
+        "land": "dawn",
+        "y": 0,
+        "height": 4956,
+        "percent": 0
+      },
+      {
+        "land": "dataran",
+        "y": 4956,
+        "height": 1467,
+        "percent": 19.54
+      },
+      {
+        "land": "musi",
+        "y": 6423.09375,
+        "height": 3095,
+        "percent": 25.32
+      },
+      {
+        "land": "sawit",
+        "y": 9517.875,
+        "height": 4124,
+        "percent": 37.52
+      },
+      {
+        "land": "bumi",
+        "y": 13642.109375,
+        "height": 3065,
+        "percent": 53.78
+      },
+      {
+        "land": "batu",
+        "y": 16707.5625,
+        "height": 3595,
+        "percent": 65.87
+      },
+      {
+        "land": "minyak",
+        "y": 20302.765625,
+        "height": 3555,
+        "percent": 80.04
+      },
+      {
+        "land": "ufuk",
+        "y": 23858.25,
+        "height": 1333,
+        "percent": 94.06
+      },
+      {
+        "land": "site-footer",
+        "y": 25191.640625,
+        "height": 1353,
+        "percent": 99.32
+      }
+    ],
+    "files": [
+      "tepi.webp",
+      "musi.webp",
+      "perahu.svg",
+      "tajuk.webp",
+      "sawit.webp",
+      "bumi.webp",
+      "batu.webp",
+      "minyak.webp",
+      "ufuk.webp"
+    ]
+  },
+  "ponsel": {
+    "range": 20929,
+    "anchors": [
+      {
+        "land": "dawn",
+        "y": 0,
+        "height": 3047,
+        "percent": 0
+      },
+      {
+        "land": "dataran",
+        "y": 3046.828125,
+        "height": 1145,
+        "percent": 14.56
+      },
+      {
+        "land": "musi",
+        "y": 4191.984375,
+        "height": 2445,
+        "percent": 20.03
+      },
+      {
+        "land": "sawit",
+        "y": 6636.609375,
+        "height": 3971,
+        "percent": 31.71
+      },
+      {
+        "land": "bumi",
+        "y": 10607.90625,
+        "height": 2351,
+        "percent": 50.69
+      },
+      {
+        "land": "batu",
+        "y": 12959.140625,
+        "height": 3379,
+        "percent": 61.92
+      },
+      {
+        "land": "minyak",
+        "y": 16338.21875,
+        "height": 2919,
+        "percent": 78.06
+      },
+      {
+        "land": "ufuk",
+        "y": 19256.78125,
+        "height": 954,
+        "percent": 92.01
+      },
+      {
+        "land": "site-footer",
+        "y": 20210.5,
+        "height": 1562,
+        "percent": 96.57
+      }
+    ],
+    "files": [
+      "tepi-sm.webp",
+      "musi-sm.webp",
+      "perahu.svg",
+      "tajuk-sm.webp",
+      "sawit-sm.webp",
+      "bumi-sm.webp",
+      "batu-sm.webp",
+      "minyak-sm.webp",
+      "ufuk-sm.webp"
+    ]
+  }
+}

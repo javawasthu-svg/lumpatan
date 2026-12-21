@@ -1,0 +1,22 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.pfx
+*.key
+
+# Dependencies and generated output
+node_modules/
+.next/
+.sanity/
+.temp/
+coverage/
+playwright-report/
+test-results/
+dist/
+out/
+*.tsbuildinfo
+*.log
+.DS_Store
+Thumbs.db

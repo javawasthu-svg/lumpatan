@@ -1,0 +1,38 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumpatan · Uji visual beranda</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#342a20;background:#f5efe3;font:16px/1.5 system-ui}main{max-width:1280px;margin:auto;padding:4vw 4vw 2vw}header{border-top:2px solid #294d3b;padding-top:1em}small{font:bold 12px/1.5 system-ui;color:#294d3b;letter-spacing:.14em;text-transform:uppercase}h1{font:clamp(42px,6vw,78px)/1 Georgia;margin:16px 0}nav{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin:18px 0}button,select,a{color:inherit;font:inherit}button,select{border:1px solid #988d7a;padding:9px 12px;border-radius:6px;background:#fff9ec;cursor:pointer}button[aria-pressed=true]{background:#294d3b;color:white;border-color:#294d3b}figure{margin:0;display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:3vw;align-items:center}figure a{background:#e3dbca;display:grid;place-items:center;border-radius:4px}img{display:block;max-height:69vh;max-width:100%}h2{font:32px/1.05 Georgia;margin:.4em 0}p{max-width:76ch}aside{margin:20px 0;border-top:1px solid #cabba5;padding:12px 0;font-size:14px}@media(max-width:820px){figure{grid-template-columns:1fr}select{max-width:100%}img{max-height:60vh}h2{font-size:24px}}
+</style>
+<main><header><small>Jurnal Desa Lumpatan &nbsp; / &nbsp; Uji visual beranda</small><h1>Dari malam ke siang</h1></header>
+<nav aria-label="Ukuran layar"><button>Desktop</button><button>Tablet</button><button>Ponsel</button><select aria-label="Tahap gulir"></select></nav>
+<figure><a target="_blank" rel="noopener"><img alt=""></a><figcaption aria-live="polite"><small></small><h2></h2><p></p><nav><button id="prev" aria-label="Tahap sebelumnya">←</button><button id="next" aria-label="Tahap berikutnya">→</button></nav></figcaption></figure>
+<aside>Buka gambar untuk melihat ukuran asli. Tangkapan layar Chromium lokal setelah pengumuman ditutup. Nama Bandar Jaya pada konten berasal dari CMS yang terhubung. <a href="scroll/measurements.json">Lihat pengukuran</a> · <a href="konsep.jpg">Referensi editorial</a></aside></main>
+<script>
+const steps=[
+["night","Malam · 0%","Lampu menyala. Kedua baris judul berada di belakang perbukitan. Identitas di navigasi dan fasad tetap terlihat."],
+["hidden","Awal · 15%","Judul masih tertutup. Perubahan langit baru dimulai."],
+["rise","Terbit · 35%","Huruf mulai tampak melalui celah di antara bukit."],
+["mountain","Fajar · 44%","Kontur bukit memotong bentuk huruf. Kantor dan bendera tetap berada di depan."],
+["lock","Siang · 71%","Judul terlihat penuh, lampu padam. Bingkai kantor mencapai posisi akhir."],
+["paper","Pengantar · 100%","Judul keluar melalui sisi atas. Kertas pengantar masuk dari bawah."],
+["statistics","Statistik","Panel data melintas di atas latar yang sama."],
+["profile","Profil desa","Celah di antara tepi kertas memperlihatkan kembali latar."],
+["news","Kabar desa","Permukaan kertas menjaga kontras teks dan foto berita."],
+["closing","Ajakan","Bagian penutup menutupi latar secara alami."],
+["footer","Kaki halaman","Identitas desa dan tautan layanan tampil tanpa pengulangan hero."],
+["reverse","Kembali · 44%","Saat gulir dibalik, langit kembali ke fajar dan huruf turun."],
+["top","Kembali · 0%","Kedua baris judul kembali tersembunyi. Lampu menyala."],
+["reduced","Gerak dikurangi","Komposisi siang statis dan akses langsung ke isi."]];
+const el=s=>document.querySelector(s),select=el("select"),buttons=[...document.querySelectorAll("main>nav button")];
+let mode=0;
+steps.forEach((s,i)=>select.add(new Option((i+1)+" · "+s[1],i)));
+function show(){const i=select.selectedIndex,[key,title,caption]=steps[i],num=String(i+1).padStart(2,"0");
+buttons.forEach((button,n)=>button.setAttribute("aria-pressed",String(n===mode)));
+el("figure a").href=el("img").src="scroll/"+["desktop","tablet","mobile"][mode]+"-"+num+"-"+key+".jpg";
+el("img").alt=title+" — "+buttons[mode].textContent;
+el("figcaption small").textContent=num+" / 14 · "+["1440 × 900","820 × 1180","390 × 844"][mode];el("h2").textContent=title;el("p").textContent=caption}
+buttons.forEach((button,i)=>button.onclick=()=>{mode=i;show()});
+select.onchange=show;
+for(const [id,n]of [["#prev",-1],["#next",1]])el(id).onclick=()=>{select.selectedIndex=(select.selectedIndex+n+14)%14;show()};
+show()
+</script></html>

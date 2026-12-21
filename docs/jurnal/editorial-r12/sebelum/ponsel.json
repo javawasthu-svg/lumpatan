@@ -1,0 +1,389 @@
+{
+  "geo": [
+    [
+      "dawn",
+      0,
+      3047
+    ],
+    [
+      "dataran",
+      3046.828125,
+      1145
+    ],
+    [
+      "musi",
+      4191.984375,
+      2445
+    ],
+    [
+      "sawit",
+      6636.609375,
+      3971
+    ],
+    [
+      "bumi",
+      10607.90625,
+      2351
+    ],
+    [
+      "batu",
+      12959.140625,
+      3379
+    ],
+    [
+      "minyak",
+      16338.21875,
+      2919
+    ],
+    [
+      "ufuk",
+      19256.78125,
+      954
+    ],
+    [
+      "site-footer",
+      20210.5,
+      1562
+    ]
+  ],
+  "logs": [],
+  "frames": [
+    {
+      "y": 0,
+      "overflow": 0,
+      "active": [],
+      "assets": []
+    },
+    {
+      "y": 1047,
+      "overflow": 0,
+      "active": [
+        "dataran"
+      ],
+      "assets": [
+        "tepi-sm.webp",
+        "musi-sm.webp",
+        "perahu.svg"
+      ]
+    },
+    {
+      "y": 2093,
+      "overflow": 0,
+      "active": [
+        "dataran"
+      ],
+      "assets": [
+        "tepi-sm.webp",
+        "musi-sm.webp",
+        "perahu.svg"
+      ]
+    },
+    {
+      "y": 3139,
+      "overflow": 0,
+      "active": [
+        "dataran"
+      ],
+      "assets": [
+        "tepi-sm.webp",
+        "musi-sm.webp",
+        "perahu.svg"
+      ]
+    },
+    {
+      "y": 4186,
+      "overflow": 0,
+      "active": [
+        "dataran"
+      ],
+      "assets": [
+        "tepi-sm.webp",
+        "musi-sm.webp",
+        "perahu.svg",
+        "tajuk-sm.webp",
+        "sawit-sm.webp"
+      ]
+    },
+    {
+      "y": 5232,
+      "overflow": 0,
+      "active": [
+        "dataran",
+        "sawit"
+      ],
+      "assets": [
+        "tepi-sm.webp",
+        "musi-sm.webp",
+        "perahu.svg",
+        "tajuk-sm.webp",
+        "sawit-sm.webp"
+      ]
+    },
+    {
+      "y": 6279,
+      "overflow": 0,
+      "active": [
+        "dataran",
+        "sawit"
+      ],
+      "assets": [
+        "tepi-sm.webp",
+        "musi-sm.webp",
+        "perahu.svg",
+        "tajuk-sm.webp",
+        "sawit-sm.webp"
+      ]
+    },
+    {
+      "y": 7325,
+      "overflow": 0,
+      "active": [
+        "sawit"
+      ],
+      "assets": [
+        "tepi-sm.webp",
+        "musi-sm.webp",
+        "perahu.svg",
+        "tajuk-sm.webp",
+        "sawit-sm.webp"
+      ]
+    },
+    {
+      "y": 8372,
+      "overflow": 0,
+      "active": [
+        "sawit"
+      ],
+      "assets": [
+        "tepi-sm.webp",
+        "musi-sm.webp",
+        "perahu.svg",
+        "tajuk-sm.webp",
+        "sawit-sm.webp",
+        "bumi-sm.webp"
+      ]
+    },
+    {
+      "y": 9418,
+      "overflow": 0,
+      "active": [
+        "sawit",
+        "bumi"
+      ],
+      "oil": "-216.0734px",
+      "assets": [
+        "tepi-sm.webp",
+        "musi-sm.webp",
+        "perahu.svg",
+        "tajuk-sm.webp",
+        "sawit-sm.webp",
+        "bumi-sm.webp"
+      ]
+    },
+    {
+      "y": 10465,
+      "overflow": 0,
+      "active": [
+        "sawit",
+        "bumi"
+      ],
+      "oil": "-1902.1622px",
+      "assets": [
+        "tepi-sm.webp",
+        "musi-sm.webp",
+        "perahu.svg",
+        "tajuk-sm.webp",
+        "sawit-sm.webp",
+        "bumi-sm.webp",
+        "batu-sm.webp"
+      ]
+    },
+    {
+      "y": 11511,
+      "overflow": 0,
+      "active": [
+        "bumi",
+        "batu"
+      ],
+      "oil": "-3586.6406px",
+      "assets": [
+        "tepi-sm.webp",
+        "musi-sm.webp",
+        "perahu.svg",
+        "tajuk-sm.webp",
+        "sawit-sm.webp",
+        "bumi-sm.webp",
+        "batu-sm.webp"
+      ]
+    },
+    {
+      "y": 12557,
+      "overflow": 0,
+      "active": [
+        "bumi",
+        "batu"
+      ],
+      "oil": "-5271.1190px",
+      "assets": [
+        "tepi-sm.webp",
+        "musi-sm.webp",
+        "perahu.svg",
+        "tajuk-sm.webp",
+        "sawit-sm.webp",
+        "bumi-sm.webp",
+        "batu-sm.webp"
+      ]
+    },
+    {
+      "y": 13604,
+      "overflow": 0,
+      "active": [
+        "batu"
+      ],
+      "oil": "-6957.2078px",
+      "assets": [
+        "tepi-sm.webp",
+        "musi-sm.webp",
+        "perahu.svg",
+        "tajuk-sm.webp",
+        "sawit-sm.webp",
+        "bumi-sm.webp",
+        "batu-sm.webp",
+        "minyak-sm.webp"
+      ]
+    },
+    {
+      "y": 14650,
+      "overflow": 0,
+      "active": [
+        "batu",
+        "minyak"
+      ],
+      "oil": "-8641.6862px",
+      "assets": [
+        "tepi-sm.webp",
+        "musi-sm.webp",
+        "perahu.svg",
+        "tajuk-sm.webp",
+        "sawit-sm.webp",
+        "bumi-sm.webp",
+        "batu-sm.webp",
+        "minyak-sm.webp"
+      ]
+    },
+    {
+      "y": 15697,
+      "overflow": 0,
+      "active": [
+        "batu",
+        "minyak"
+      ],
+      "oil": "-10327.7750px",
+      "assets": [
+        "tepi-sm.webp",
+        "musi-sm.webp",
+        "perahu.svg",
+        "tajuk-sm.webp",
+        "sawit-sm.webp",
+        "bumi-sm.webp",
+        "batu-sm.webp",
+        "minyak-sm.webp"
+      ]
+    },
+    {
+      "y": 16743,
+      "overflow": 0,
+      "active": [
+        "minyak"
+      ],
+      "oil": "-12012.2534px",
+      "assets": [
+        "tepi-sm.webp",
+        "musi-sm.webp",
+        "perahu.svg",
+        "tajuk-sm.webp",
+        "sawit-sm.webp",
+        "bumi-sm.webp",
+        "batu-sm.webp",
+        "minyak-sm.webp",
+        "ufuk-sm.webp"
+      ]
+    },
+    {
+      "y": 17790,
+      "overflow": 0,
+      "active": [
+        "minyak",
+        "ufuk"
+      ],
+      "oil": "-13698.3422px",
+      "assets": [
+        "tepi-sm.webp",
+        "musi-sm.webp",
+        "perahu.svg",
+        "tajuk-sm.webp",
+        "sawit-sm.webp",
+        "bumi-sm.webp",
+        "batu-sm.webp",
+        "minyak-sm.webp",
+        "ufuk-sm.webp"
+      ]
+    },
+    {
+      "y": 18836,
+      "overflow": 0,
+      "active": [
+        "minyak",
+        "ufuk"
+      ],
+      "oil": "-15382.8206px",
+      "assets": [
+        "tepi-sm.webp",
+        "musi-sm.webp",
+        "perahu.svg",
+        "tajuk-sm.webp",
+        "sawit-sm.webp",
+        "bumi-sm.webp",
+        "batu-sm.webp",
+        "minyak-sm.webp",
+        "ufuk-sm.webp"
+      ]
+    },
+    {
+      "y": 19883,
+      "overflow": 0,
+      "active": [
+        "ufuk"
+      ],
+      "assets": [
+        "tepi-sm.webp",
+        "musi-sm.webp",
+        "perahu.svg",
+        "tajuk-sm.webp",
+        "sawit-sm.webp",
+        "bumi-sm.webp",
+        "batu-sm.webp",
+        "minyak-sm.webp",
+        "ufuk-sm.webp"
+      ]
+    },
+    {
+      "y": 20929,
+      "overflow": 0,
+      "active": [
+        "ufuk"
+      ],
+      "assets": [
+        "tepi-sm.webp",
+        "musi-sm.webp",
+        "perahu.svg",
+        "tajuk-sm.webp",
+        "sawit-sm.webp",
+        "bumi-sm.webp",
+        "batu-sm.webp",
+        "minyak-sm.webp",
+        "ufuk-sm.webp"
+      ]
+    }
+  ]
+}

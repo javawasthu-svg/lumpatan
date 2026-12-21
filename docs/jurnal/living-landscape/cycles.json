@@ -1,0 +1,62 @@
+[
+  {
+    "assets": 2519037,
+    "elements": 1194,
+    "documents": 4,
+    "nodes": 4653,
+    "jsEventListeners": 786,
+    "heap": 13676880,
+    "fps": 59.40803458022877,
+    "median": 16.699999999999818,
+    "p95": 16.800000000000182,
+    "slow": 0
+  },
+  {
+    "assets": 2519037,
+    "elements": 1194,
+    "documents": 4,
+    "nodes": 4653,
+    "jsEventListeners": 786,
+    "heap": 13814468,
+    "fps": 60.005712543834164,
+    "median": 16.699999999999818,
+    "p95": 16.700000000000728,
+    "slow": 0
+  },
+  {
+    "assets": 2519037,
+    "elements": 1194,
+    "documents": 4,
+    "nodes": 4653,
+    "jsEventListeners": 786,
+    "heap": 13901504,
+    "fps": 60.00330018150999,
+    "median": 16.69999999999891,
+    "p95": 16.700000000000728,
+    "slow": 0
+  },
+  {
+    "assets": 2519037,
+    "elements": 1194,
+    "documents": 4,
+    "nodes": 4653,
+    "jsEventListeners": 786,
+    "heap": 13899928,
+    "fps": 60.002400096003825,
+    "median": 16.69999999999891,
+    "p95": 16.700000000000728,
+    "slow": 0
+  },
+  {
+    "assets": 2519037,
+    "elements": 1194,
+    "documents": 4,
+    "nodes": 4653,
+    "jsEventListeners": 786,
+    "heap": 13906716,
+    "fps": 60.00510043353686,
+    "median": 16.700000000000728,
+    "p95": 16.700000000000728,
+    "slow": 0
+  }
+]

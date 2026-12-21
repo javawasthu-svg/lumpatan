@@ -1,0 +1,222 @@
+[
+  {
+    "file": "home-1366",
+    "path": "/",
+    "status": 200,
+    "overflow": 0,
+    "height": 18844,
+    "assets": 9,
+    "bytes": 4107913,
+    "h1": "LUMPATAN",
+    "errors": []
+  },
+  {
+    "file": "profil-desa-1366",
+    "path": "/profil-desa",
+    "status": 200,
+    "overflow": 0,
+    "height": 1800,
+    "assets": 0,
+    "bytes": 8060,
+    "h1": "Profil Desa Lumpatan",
+    "errors": []
+  },
+  {
+    "file": "pemerintahan-1366",
+    "path": "/pemerintahan",
+    "status": 200,
+    "overflow": 0,
+    "height": 2609,
+    "assets": 0,
+    "bytes": 8060,
+    "h1": "Pemerintahan Desa Lumpatan",
+    "errors": []
+  },
+  {
+    "file": "informasi-1366",
+    "path": "/informasi",
+    "status": 200,
+    "overflow": 0,
+    "height": 4764,
+    "assets": 0,
+    "bytes": 9239,
+    "h1": "Informasi Pelayanan Desa",
+    "errors": []
+  },
+  {
+    "file": "berita-1366",
+    "path": "/berita",
+    "status": 200,
+    "overflow": 0,
+    "height": 2068,
+    "assets": 0,
+    "bytes": 8060,
+    "h1": "Berita Desa",
+    "errors": []
+  },
+  {
+    "file": "berita-detail-1366",
+    "path": "/berita/dongkrak-ekonomi-warga-pemdes-bandar-jaya-rampungkan-pembangunan-sentra-umkm-dan-jalan-usaha-tan",
+    "status": 200,
+    "overflow": 0,
+    "height": 3469,
+    "assets": 0,
+    "bytes": 8060,
+    "h1": "Dongkrak Ekonomi Warga, Pemdes Bandar Jaya Rampungkan Pembangunan Sentra UMKM dan Jalan Usaha Tani",
+    "errors": []
+  },
+  {
+    "file": "kegiatan-1366",
+    "path": "/kegiatan",
+    "status": 200,
+    "overflow": 0,
+    "height": 1658,
+    "assets": 0,
+    "bytes": 8060,
+    "h1": "Kegiatan Desa Lumpatan",
+    "errors": []
+  },
+  {
+    "file": "pengumuman-1366",
+    "path": "/pengumuman",
+    "status": 200,
+    "overflow": 0,
+    "height": 1536,
+    "assets": 0,
+    "bytes": 8060,
+    "h1": "Pengumuman Desa",
+    "errors": []
+  },
+  {
+    "file": "pengumuman-detail-1366",
+    "path": "/pengumuman/tentangjadwal-musyawarah-desa-musdes-penyusunan-rkpdes-tahun-anggaran-2027-dan-uji-coba-aplikasi",
+    "status": 200,
+    "overflow": 0,
+    "height": 2234,
+    "assets": 0,
+    "bytes": 8060,
+    "h1": "PELAKSANAAN LELANG LEBAK LEBUNG, SUNGAI, DANAU, TANAH NYURUNG DAN PELABUHAN",
+    "errors": []
+  },
+  {
+    "file": "profil-tokoh-1366",
+    "path": "/profil-tokoh",
+    "status": 200,
+    "overflow": 0,
+    "height": 1581,
+    "assets": 0,
+    "bytes": 8060,
+    "h1": "Profil Tokoh Desa Lumpatan",
+    "errors": []
+  },
+  {
+    "file": "home-390",
+    "path": "/",
+    "status": 200,
+    "overflow": 0,
+    "height": 21772,
+    "assets": 9,
+    "bytes": 2141671,
+    "h1": "LUMPATAN",
+    "errors": []
+  },
+  {
+    "file": "profil-desa-390",
+    "path": "/profil-desa",
+    "status": 200,
+    "overflow": 0,
+    "height": 2690,
+    "assets": 0,
+    "bytes": 8060,
+    "h1": "Profil Desa Lumpatan",
+    "errors": []
+  },
+  {
+    "file": "pemerintahan-390",
+    "path": "/pemerintahan",
+    "status": 200,
+    "overflow": 0,
+    "height": 3659,
+    "assets": 0,
+    "bytes": 8060,
+    "h1": "Pemerintahan Desa Lumpatan",
+    "errors": []
+  },
+  {
+    "file": "informasi-390",
+    "path": "/informasi",
+    "status": 200,
+    "overflow": 0,
+    "height": 8721,
+    "assets": 0,
+    "bytes": 9239,
+    "h1": "Informasi Pelayanan Desa",
+    "errors": []
+  },
+  {
+    "file": "berita-390",
+    "path": "/berita",
+    "status": 200,
+    "overflow": 0,
+    "height": 3329,
+    "assets": 0,
+    "bytes": 8060,
+    "h1": "Berita Desa",
+    "errors": []
+  },
+  {
+    "file": "berita-detail-390",
+    "path": "/berita/dongkrak-ekonomi-warga-pemdes-bandar-jaya-rampungkan-pembangunan-sentra-umkm-dan-jalan-usaha-tan",
+    "status": 200,
+    "overflow": 0,
+    "height": 4741,
+    "assets": 0,
+    "bytes": 8060,
+    "h1": "Dongkrak Ekonomi Warga, Pemdes Bandar Jaya Rampungkan Pembangunan Sentra UMKM dan Jalan Usaha Tani",
+    "errors": []
+  },
+  {
+    "file": "kegiatan-390",
+    "path": "/kegiatan",
+    "status": 200,
+    "overflow": 0,
+    "height": 2260,
+    "assets": 0,
+    "bytes": 8060,
+    "h1": "Kegiatan Desa Lumpatan",
+    "errors": []
+  },
+  {
+    "file": "pengumuman-390",
+    "path": "/pengumuman",
+    "status": 200,
+    "overflow": 0,
+    "height": 2477,
+    "assets": 0,
+    "bytes": 8060,
+    "h1": "Pengumuman Desa",
+    "errors": []
+  },
+  {
+    "file": "pengumuman-detail-390",
+    "path": "/pengumuman/tentangjadwal-musyawarah-desa-musdes-penyusunan-rkpdes-tahun-anggaran-2027-dan-uji-coba-aplikasi",
+    "status": 200,
+    "overflow": 0,
+    "height": 2787,
+    "assets": 0,
+    "bytes": 8060,
+    "h1": "PELAKSANAAN LELANG LEBAK LEBUNG, SUNGAI, DANAU, TANAH NYURUNG DAN PELABUHAN",
+    "errors": []
+  },
+  {
+    "file": "profil-tokoh-390",
+    "path": "/profil-tokoh",
+    "status": 200,
+    "overflow": 0,
+    "height": 2234,
+    "assets": 0,
+    "bytes": 8060,
+    "h1": "Profil Tokoh Desa Lumpatan",
+    "errors": []
+  }
+]

@@ -1,0 +1,763 @@
+{
+  "errors": [
+    "%c%s%c Gagal menyiapkan statistik demografi publik: background: #e6e6e6;background: light-dark(rgba(0,0,0,0.1), rgba(255,255,255,0.25));color: #000000;color: light-dark(#00000"
+  ],
+  "devices": [
+    {
+      "device": "desktop",
+      "width": 1440,
+      "height": 900,
+      "stages": [
+        {
+          "y": 0,
+          "office": [
+            208.0124969482422,
+            173.6641845703125,
+            1023.9749145507812,
+            787.8245849609375
+          ],
+          "heading": 576,
+          "opacity": "1",
+          "window": "1",
+          "day": "0",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "01-night",
+          "titlePixels": 0
+        },
+        {
+          "y": 169,
+          "office": [
+            215.40489196777344,
+            188.40631103515625,
+            1009.1900634765625,
+            776.449462890625
+          ],
+          "heading": 575.7091064453125,
+          "opacity": "1",
+          "window": "0.999999",
+          "day": "0",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "02-hidden",
+          "titlePixels": 0
+        },
+        {
+          "y": 394,
+          "office": [
+            239.26097106933594,
+            235.98077392578125,
+            961.47802734375,
+            739.7407836914062
+          ],
+          "heading": 344.12213134765625,
+          "opacity": "1",
+          "window": "0.679682",
+          "day": "0",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "03-rise",
+          "titlePixels": 1977
+        },
+        {
+          "y": 495,
+          "office": [
+            251.0074005126953,
+            259.40576171875,
+            937.9852905273438,
+            721.6659545898438
+          ],
+          "heading": 261.7030334472656,
+          "opacity": "1",
+          "window": "0.429455",
+          "day": "0.0696519",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "04-mountain",
+          "titlePixels": 29793
+        },
+        {
+          "y": 799,
+          "office": [
+            270.45001220703125,
+            298.17889404296875,
+            899.0999145507812,
+            691.7484130859375
+          ],
+          "heading": 126,
+          "opacity": "1",
+          "window": "0",
+          "day": "1",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "05-lock",
+          "titlePixels": 78991
+        },
+        {
+          "y": 1126,
+          "office": [
+            270.45001220703125,
+            298.17889404296875,
+            899.0999145507812,
+            691.7484130859375
+          ],
+          "heading": -387,
+          "opacity": "1",
+          "window": "0",
+          "day": "1",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "06-paper"
+        },
+        {
+          "y": 2290,
+          "office": [
+            270.45001220703125,
+            298.17889404296875,
+            899.0999145507812,
+            691.7484130859375
+          ],
+          "heading": -387,
+          "opacity": "1",
+          "window": "0",
+          "day": "1",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "07-statistics"
+        },
+        {
+          "y": 4211,
+          "office": [
+            270.45001220703125,
+            298.17889404296875,
+            899.0999145507812,
+            691.7484130859375
+          ],
+          "heading": -387,
+          "opacity": "1",
+          "window": "0",
+          "day": "1",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "08-profile"
+        },
+        {
+          "y": 6317,
+          "office": [
+            270.45001220703125,
+            298.17889404296875,
+            899.0999145507812,
+            691.7484130859375
+          ],
+          "heading": -387,
+          "opacity": "1",
+          "window": "0",
+          "day": "1",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "09-news"
+        },
+        {
+          "y": 9643,
+          "office": [
+            270.45001220703125,
+            298.17889404296875,
+            899.0999145507812,
+            691.7484130859375
+          ],
+          "heading": -387,
+          "opacity": "1",
+          "window": "0",
+          "day": "1",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "10-closing"
+        },
+        {
+          "y": 10423,
+          "office": [
+            270.45001220703125,
+            298.17889404296875,
+            899.0999145507812,
+            691.7484130859375
+          ],
+          "heading": -387,
+          "opacity": "1",
+          "window": "0",
+          "day": "1",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "11-footer"
+        },
+        {
+          "y": 494,
+          "office": [
+            250.896240234375,
+            259.18414306640625,
+            938.20751953125,
+            721.8369750976562
+          ],
+          "heading": 262.44610595703125,
+          "opacity": "1",
+          "window": "0.431949",
+          "day": "0.0673413",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "12-reverse",
+          "titlePixels": 29766
+        },
+        {
+          "y": 0,
+          "office": [
+            208.0124969482422,
+            173.6641845703125,
+            1023.9749145507812,
+            787.8245849609375
+          ],
+          "heading": 576,
+          "opacity": "1",
+          "window": "1",
+          "day": "0",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "13-top",
+          "titlePixels": 0
+        },
+        {
+          "y": 0,
+          "office": [
+            270.45001220703125,
+            298.17889404296875,
+            899.0999145507812,
+            691.7484130859375
+          ],
+          "heading": 126,
+          "opacity": "1",
+          "window": "0",
+          "day": "1",
+          "position": "relative",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "14-reduced"
+        }
+      ]
+    },
+    {
+      "device": "tablet",
+      "width": 820,
+      "height": 1180,
+      "stages": [
+        {
+          "y": 0,
+          "office": [
+            -73.2874984741211,
+            494.38775634765625,
+            966.574951171875,
+            743.6535034179688
+          ],
+          "heading": 802.390625,
+          "opacity": "1",
+          "window": "1",
+          "day": "0",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "01-night",
+          "titlePixels": 0
+        },
+        {
+          "y": 221,
+          "office": [
+            -66.34281921386719,
+            508.23687744140625,
+            952.6856079101562,
+            732.9674682617188
+          ],
+          "heading": 802.390625,
+          "opacity": "1",
+          "window": "1",
+          "day": "0",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "02-hidden",
+          "titlePixels": 0
+        },
+        {
+          "y": 516,
+          "office": [
+            -43.84015655517578,
+            553.11181640625,
+            907.6802978515625,
+            698.341796875
+          ],
+          "heading": 498.8855895996094,
+          "opacity": "1",
+          "window": "0.680724",
+          "day": "0",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "03-rise",
+          "titlePixels": 13268
+        },
+        {
+          "y": 649,
+          "office": [
+            -32.702762603759766,
+            575.3220825195312,
+            885.405517578125,
+            681.2041625976562
+          ],
+          "heading": 390.3123779296875,
+          "opacity": "1",
+          "window": "0.429455",
+          "day": "0.0696519",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "04-mountain",
+          "titlePixels": 28567
+        },
+        {
+          "y": 1047,
+          "office": [
+            -14.349998474121094,
+            611.9212646484375,
+            848.699951171875,
+            652.9639892578125
+          ],
+          "heading": 212.390625,
+          "opacity": "1",
+          "window": "0",
+          "day": "1",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "05-lock",
+          "titlePixels": 30587
+        },
+        {
+          "y": 1476,
+          "office": [
+            -14.349998474121094,
+            611.9212646484375,
+            848.699951171875,
+            652.9639892578125
+          ],
+          "heading": -460.2093505859375,
+          "opacity": "1",
+          "window": "0",
+          "day": "1",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "06-paper"
+        },
+        {
+          "y": 2648,
+          "office": [
+            -14.349998474121094,
+            611.9212646484375,
+            848.699951171875,
+            652.9639892578125
+          ],
+          "heading": -460.2093505859375,
+          "opacity": "1",
+          "window": "0",
+          "day": "1",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "07-statistics"
+        },
+        {
+          "y": 4832,
+          "office": [
+            -14.349998474121094,
+            611.9212646484375,
+            848.699951171875,
+            652.9639892578125
+          ],
+          "heading": -460.2093505859375,
+          "opacity": "1",
+          "window": "0",
+          "day": "1",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "08-profile"
+        },
+        {
+          "y": 7166,
+          "office": [
+            -14.349998474121094,
+            611.9212646484375,
+            848.699951171875,
+            652.9639892578125
+          ],
+          "heading": -460.2093505859375,
+          "opacity": "1",
+          "window": "0",
+          "day": "1",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "09-news"
+        },
+        {
+          "y": 11031,
+          "office": [
+            -14.349998474121094,
+            611.9212646484375,
+            848.699951171875,
+            652.9639892578125
+          ],
+          "heading": -460.2093505859375,
+          "opacity": "1",
+          "window": "0",
+          "day": "1",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "10-closing"
+        },
+        {
+          "y": 11599,
+          "office": [
+            -14.349998474121094,
+            611.9212646484375,
+            848.699951171875,
+            652.9639892578125
+          ],
+          "heading": -460.2093505859375,
+          "opacity": "1",
+          "window": "0",
+          "day": "1",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "11-footer"
+        },
+        {
+          "y": 648,
+          "office": [
+            -32.78277587890625,
+            575.1625366210938,
+            885.5655517578125,
+            681.3272094726562
+          ],
+          "heading": 391.0552673339844,
+          "opacity": "1",
+          "window": "0.431357",
+          "day": "0.0678866",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "12-reverse",
+          "titlePixels": 28504
+        },
+        {
+          "y": 0,
+          "office": [
+            -73.2874984741211,
+            494.38775634765625,
+            966.574951171875,
+            743.6535034179688
+          ],
+          "heading": 802.390625,
+          "opacity": "1",
+          "window": "1",
+          "day": "0",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "13-top",
+          "titlePixels": 0
+        },
+        {
+          "y": 0,
+          "office": [
+            -14.349998474121094,
+            611.9212646484375,
+            848.699951171875,
+            652.9639892578125
+          ],
+          "heading": 212.390625,
+          "opacity": "1",
+          "window": "0",
+          "day": "1",
+          "position": "relative",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "14-reduced"
+        }
+      ]
+    },
+    {
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "stages": [
+        {
+          "y": 0,
+          "office": [
+            -37.046875,
+            497.6493835449219,
+            464.09375,
+            357.0625305175781
+          ],
+          "heading": 616.1199951171875,
+          "opacity": "1",
+          "window": "1",
+          "day": "0",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "01-night",
+          "titlePixels": 0
+        },
+        {
+          "y": 82,
+          "office": [
+            -37.046875,
+            497.6493835449219,
+            464.09375,
+            357.0625305175781
+          ],
+          "heading": 616.1199951171875,
+          "opacity": "1",
+          "window": "1",
+          "day": "0",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "02-hidden",
+          "titlePixels": 0
+        },
+        {
+          "y": 192,
+          "office": [
+            -37.046875,
+            497.6493835449219,
+            464.09375,
+            357.0625305175781
+          ],
+          "heading": 407.5805358886719,
+          "opacity": "1",
+          "window": "0.680311",
+          "day": "0",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "03-rise",
+          "titlePixels": 3002
+        },
+        {
+          "y": 241,
+          "office": [
+            -37.046875,
+            497.6493835449219,
+            464.09375,
+            357.0625305175781
+          ],
+          "heading": 333.69183349609375,
+          "opacity": "1",
+          "window": "0.431405",
+          "day": "0.0678426",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "04-mountain",
+          "titlePixels": 8148
+        },
+        {
+          "y": 390,
+          "office": [
+            -37.046875,
+            497.6493835449219,
+            464.09375,
+            357.0625305175781
+          ],
+          "heading": 211,
+          "opacity": "1",
+          "window": "0",
+          "day": "1",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "05-lock",
+          "titlePixels": 10072
+        },
+        {
+          "y": 550,
+          "office": [
+            -37.046875,
+            497.6493835449219,
+            464.09375,
+            357.0625305175781
+          ],
+          "heading": -270.0799865722656,
+          "opacity": "1",
+          "window": "0",
+          "day": "1",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "06-paper"
+        },
+        {
+          "y": 2094,
+          "office": [
+            -37.046875,
+            497.6493835449219,
+            464.09375,
+            357.0625305175781
+          ],
+          "heading": -270.0799865722656,
+          "opacity": "1",
+          "window": "0",
+          "day": "1",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "07-statistics"
+        },
+        {
+          "y": 4976,
+          "office": [
+            -37.046875,
+            497.6493835449219,
+            464.09375,
+            357.0625305175781
+          ],
+          "heading": -270.0799865722656,
+          "opacity": "1",
+          "window": "0",
+          "day": "1",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "08-profile"
+        },
+        {
+          "y": 7388,
+          "office": [
+            -37.046875,
+            497.6493835449219,
+            464.09375,
+            357.0625305175781
+          ],
+          "heading": -270.0799865722656,
+          "opacity": "1",
+          "window": "0",
+          "day": "1",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "09-news"
+        },
+        {
+          "y": 11543,
+          "office": [
+            -37.046875,
+            497.6493835449219,
+            464.09375,
+            357.0625305175781
+          ],
+          "heading": -270.0799865722656,
+          "opacity": "1",
+          "window": "0",
+          "day": "1",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "10-closing"
+        },
+        {
+          "y": 12218,
+          "office": [
+            -37.046875,
+            497.6493835449219,
+            464.09375,
+            357.0625305175781
+          ],
+          "heading": -270.0799865722656,
+          "opacity": "1",
+          "window": "0",
+          "day": "1",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "11-footer"
+        },
+        {
+          "y": 240,
+          "office": [
+            -37.046875,
+            497.6493835449219,
+            464.09375,
+            357.0625305175781
+          ],
+          "heading": 335.06732177734375,
+          "opacity": "1",
+          "window": "0.436524",
+          "day": "0.0631948",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "12-reverse",
+          "titlePixels": 8094
+        },
+        {
+          "y": 0,
+          "office": [
+            -37.046875,
+            497.6493835449219,
+            464.09375,
+            357.0625305175781
+          ],
+          "heading": 616.1199951171875,
+          "opacity": "1",
+          "window": "1",
+          "day": "0",
+          "position": "fixed",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "13-top",
+          "titlePixels": 0
+        },
+        {
+          "y": 0,
+          "office": [
+            -37.046875,
+            497.6493835449219,
+            464.09375,
+            357.0625305175781
+          ],
+          "heading": 211,
+          "opacity": "1",
+          "window": "0",
+          "day": "1",
+          "position": "relative",
+          "overflow": 0,
+          "duplicates": 0,
+          "name": "14-reduced"
+        }
+      ]
+    }
+  ]
+}
